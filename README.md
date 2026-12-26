@@ -60,6 +60,18 @@ On Windows, write `py` for `python3` and `copy` for `cp`. A stopped run goes on 
 
 Does the brand sell in China? `--cn <its Chinese name>` adds a page of Xiaohongshu and one of Douyin for $0.04. See [the one of Notion](examples/competitor-teardown/teardown-notion.com/report.md), in Chinese.
 
+## In Google Sheets
+
+[google-sheets/Code.gs](google-sheets/Code.gs) writes traffic into the rows of a sheet you already have.
+
+1. In the sheet: Extensions > Apps Script. Paste the file, save, and reload the sheet.
+2. Website traffic > Set the API key.
+3. Select the cells with the websites, then Website traffic > Fill in the selected websites.
+
+The first time, Google says it has not verified this app, because you pasted the script in yourself. Click Advanced, then Go to the project: you are giving your own copy access to this one sheet, and nobody else.
+
+The results go into the eleven columns to the right, on the same rows. It stops if something is already there. Rows that did not come back say why; select the same rows again and only those are asked for. If Apps Script opens with "Sorry, unable to open the file", several Google accounts are signed in: open the sheet in a private window with just one.
+
 ## What the figures are
 
 - **Visits, countries, channels:** an estimate for a whole site, logged-in users and customers' pages included. Small sites are estimated roughly. For your own site, your own analytics are right.
