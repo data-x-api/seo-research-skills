@@ -8,6 +8,7 @@
 |---|---|---|---|
 | [看透一个对手](skills/competitor-teardown/SKILL.md) | 一个对手的网址 | 一页报告：访客从哪来、靠哪些词和页面、在投什么广告、别人夸什么骂什么、AI 推不推荐它 | 约 $0.15；快查版 $0.03 |
 | [批量看站](skills/bulk-website-traffic/SKILL.md) | 1 到 100 个网址 | 每站一行：月访问量、三个月走势、国家、渠道、AI 带来的占比，可加域名权重（DR）和美国自然搜索流量 | 每站 $0.002 |
+| [扒差评找机会](skills/pain-point-finder/SKILL.md) | 1 到 5 个同类产品 | 用户说哪里不好、原话和出处、有没有人说相反的、每条一个待验证的假设，外加有人在谷歌搜什么 | 三个产品约 $0.08 |
 
 每个数、每句原话都带原链接。装了 Python 3.9 就能用。数据来自 [DataXAPI](https://dataxapi.com/zh/?ref=gh-seo-research-skills)，按次付费，失败不收费。
 
@@ -15,13 +16,15 @@
 npx skills add data-x-api/seo-research-skills
 ```
 
-[领 Key](https://dataxapi.com/zh/signin/?button=gh-seo-research-skills)，不用绑卡。试用额度够快查 3 个对手，或者查 50 个网站的流量。
+[领 Key](https://dataxapi.com/zh/signin/?button=gh-seo-research-skills)，不用绑卡。试用额度够快查 3 个对手，或者查 50 个网站的流量，或者扒一次三个产品的差评。
 
 ## 装好以后这样说
 
 > 帮我拆一下 notion.com：它的客户从哪来，大家在抱怨什么？国内也查一下。
 
 > 这是我名单里的 80 个网站，每行加上月访问量和第一国家，顺序别动。
+
+> 户外电源这几家，Jackery、EcoFlow、Bluetti，用户都在骂什么？我该先去问谁、问什么？
 
 它会先报最多花多少，你同意了才跑，不会超。
 
@@ -41,6 +44,16 @@ npx skills add data-x-api/seo-research-skills
 | juejin.cn | 336 万 | -11% | CN 86.8%、HK 4.5%、US 3.7% | 43.3% | 43.6% | 0.3% |
 | v2ex.com | 729 万 | +28% | CN 69.8%、US 13.7%、HK 9.5% | 15.6% | 77.0% | 0.5% |
 
+三家户外电源的用户在说哪里不好：读了 133 条评价和帖子，归成 8 类，取数 $0.0831。[直接看](examples/pain-point-finder/power-stations/report.md)，[每条的出处](examples/pain-point-finder/power-stations/evidence.csv)。前三类：
+
+| 痛点 | 几条说到（共读 133 条） | 哪些产品（占它读到的） | 抱怨有多扎实 |
+| --- | ---: | --- | --- |
+| 坏了以后保修走不通，来回折腾很久 | 20 | Jackery 5/46，EcoFlow 7/47，Bluetti 8/40 | 反复出现 |
+| 付了款才知道要等一两个月，交期还一推再推 | 18 | Jackery 8/46，EcoFlow 4/47，Bluetti 6/40 | 反复出现 |
+| 订单取消不掉，退款拖着 | 8 | Jackery 2/46，EcoFlow 4/47，Bluetti 2/40 | 反复出现 |
+
+读和归类是你的 AI 做的；脚本负责取数、逐字核对引文、数数。上面的钱只是取数的，不含 AI。差评取的是英文的。
+
 ## 不用 AI，自己跑
 
 ```bash
@@ -54,6 +67,9 @@ python3 skills/competitor-teardown/scripts/teardown.py notion.com --brand Notion
 # 去掉 --plan 就开始，跑完打开 teardown-notion.com/report.html
 # 先快看一眼就加 --quick，约 $0.03，不含流量最多的页面和长词表
 python3 skills/bulk-website-traffic/scripts/site_traffic.py --lang zh --file sites.csv
+
+# 先把差评取回来；怎么读、怎么归类写在 SKILL.md 里，你自己或让 AI 来
+python3 skills/pain-point-finder/scripts/pain_points.py --lang zh jackery.com EcoFlow=ecoflow.com Bluetti=bluettipower.com
 ```
 
 Windows 上把 `python3` 换成 `py`，`cp` 换成 `copy`。中途断了，原样再跑一次就接着来，一天之内同一条不会扣两次。
@@ -77,6 +93,7 @@ Windows 上把 `python3` 换成 `py`，`cp` 换成 `copy`。中途断了，原�
 - **访问量、国家、渠道**：对整个网站的估算，登录后的页面、客户建的页面都算在里面。小站估得粗。自己的网站以自己的统计后台为准。
 - **美国自然搜索流量**：对其中一部分的估算，算法不同，不要拿来相减。
 - **空着的格**是没查到，旁边写了原因，不会写成 0。
+- **痛点**数的是读到的评价和帖子里有几条，来的地方本来就是抱怨的多。它不是客户里的占比，也证明不了有人愿意付钱。
 - **AI 的回答**每次都会变，每个问题只问了一次。
 
 更多：[网站流量接口](https://dataxapi.com/zh/apis/similarweb/?ref=gh-seo-research-skills) · [全部接口和价格](https://dataxapi.com/zh/pricing/?ref=gh-seo-research-skills) · MIT 许可

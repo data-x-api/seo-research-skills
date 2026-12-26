@@ -8,6 +8,7 @@ Skills for Claude Code, Codex, Cursor and other agents, each with a plain Python
 |---|---|---|---|
 | [competitor-teardown](skills/competitor-teardown/SKILL.md) | one competitor's website | one page: where its visitors come from, the words and pages that bring them, the ads it runs, what people praise and complain about, whether AI assistants recommend it | about $0.15; `--quick` $0.03 |
 | [bulk-website-traffic](skills/bulk-website-traffic/SKILL.md) | 1 to 100 websites | one row a site: visits, three-month trend, countries, channels, the share AI sends, and on request domain rating (DR) and US search traffic | $0.002 a site |
+| [pain-point-finder](skills/pain-point-finder/SKILL.md) | 1 to 5 rival products | what their users say goes wrong, each quote checked against its source, what speaks against it, a guess to test for each, and what people type into Google | about $0.08 for three products |
 
 Every figure and quote links to where it was read. Nothing to install beyond Python 3.9. The data comes from [DataXAPI](https://dataxapi.com/?ref=gh-seo-research-skills), paid per call; failed calls are not charged.
 
@@ -15,13 +16,15 @@ Every figure and quote links to where it was read. Nothing to install beyond Pyt
 npx skills add data-x-api/seo-research-skills
 ```
 
-[Get a key](https://dataxapi.com/signin/?button=gh-seo-research-skills): no card. The free trial covers three quick teardowns, or the traffic of 50 websites.
+[Get a key](https://dataxapi.com/signin/?button=gh-seo-research-skills): no card. The free trial covers three quick teardowns, or the traffic of 50 websites, or one pain-point report on three products.
 
 ## Then ask your agent
 
 > Tear down typeform.com. How does it get customers, and what do they complain about?
 
 > Here are 80 websites from my lead list. Add monthly traffic and top country to each row, and keep the order.
+
+> What do users of Calendly, Acuity Scheduling and SavvyCal complain about, and what should I go and ask them?
 
 It tells you the most it can cost, waits for your yes, and stays under that.
 
@@ -41,6 +44,16 @@ Twenty AI photo editors in one table, the same day: $0.35 with every extra, $0.0
 | picsart.com | 15.4M | -3% | IN 22.6%, US 16.6%, PH 5.5% | 60.0% | 27.3% | 1.6% | 83 | 2.1M |
 | fotor.com | 5.5M | -9% | RU 19.1%, US 13.6%, IN 4.9% | 58.7% | 31.2% | 0.7% | 82 | 344.8K |
 
+What goes wrong for users of three scheduling tools: 125 posts and reviews read, seven pains, $0.084 for the data. [Read it](examples/pain-point-finder/scheduling-tools/report.md); [every link counted](examples/pain-point-finder/scheduling-tools/evidence.csv). The first three:
+
+| Pain | Said in (of 125 read) | Products (of theirs read) | How solid |
+| --- | ---: | --- | --- |
+| Nobody to talk to when something breaks: a chatbot, or no answer | 13 | Calendly 8/55, Acuity Scheduling 5/51 | repeated |
+| The useful parts sit behind the paid plan, or cost too much for a one-person business | 8 | Calendly 4/55, Acuity Scheduling 4/51 | repeated |
+| Still charged after pausing, leaving or trying to cancel | 7 | Calendly 4/55, Acuity Scheduling 3/51 | repeated |
+
+Your agent reads and groups; the script fetches, refuses a quote that is not word for word, and counts. The cost is the data alone, not your agent's.
+
 ## Without an agent
 
 ```bash
@@ -54,6 +67,9 @@ python3 skills/competitor-teardown/scripts/teardown.py typeform.com --brand Type
 # the same without --plan runs it; open teardown-typeform.com/report.html
 # add --quick for a first look at about $0.03: without its pages and long word list
 python3 skills/bulk-website-traffic/scripts/site_traffic.py --file sites.csv
+
+# gathers the complaints; reading and grouping them is for you or your agent, as SKILL.md says
+python3 skills/pain-point-finder/scripts/pain_points.py calendly.com "Acuity Scheduling=acuityscheduling.com" savvycal.com
 ```
 
 On Windows, write `py` for `python3` and `copy` for `cp`. A stopped run goes on where it left off when you give the same command again, and nothing is paid for twice within a day.
@@ -77,6 +93,7 @@ The results go into the eleven columns to the right, on the same rows. It stops 
 - **Visits, countries, channels:** an estimate for a whole site, logged-in users and customers' pages included. Small sites are estimated roughly. For your own site, your own analytics are right.
 - **US organic search:** an estimate of one part of that, by another method. Do not subtract one from the other.
 - **An empty cell** means not known, with the reason beside it. It is never written as 0.
+- **Pains** are counted in posts and reviews out of those read, where people go to complain. It is not a share of customers and does not show that anybody would pay.
 - **An AI answer** changes from one asking to the next. Each question is asked once.
 
 More: [website traffic API](https://dataxapi.com/apis/similarweb/?ref=gh-seo-research-skills) · [every endpoint and price](https://dataxapi.com/pricing/?ref=gh-seo-research-skills) · MIT licence

@@ -17,6 +17,7 @@ from urllib.parse import parse_qsl, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 TRAFFIC = ROOT / "skills/bulk-website-traffic/scripts/site_traffic.py"
 TEARDOWN = ROOT / "skills/competitor-teardown/scripts/teardown.py"
+PAINS = ROOT / "skills/pain-point-finder/scripts/pain_points.py"
 # The scripts have no switch for tests: their requests are turned to the stand-in before they start; to anywhere else, the run fails.
 SWAP = """import os, runpy, sys, time, urllib.request as u
 real, nap, clock = u.Request, time.sleep, time.monotonic
@@ -31,7 +32,7 @@ runpy.run_path(sys.argv[0], run_name="__main__")"""
 SPEED = 100  # how much faster than life the scripts' clock runs
 PRICES = {"similarweb.sites.metrics": "0.002", "ahrefs.domains.metrics": "0.0075", "semrush.domains.metrics": "0.008", "similarweb.sites.related": "0.002", "seo.domains.pages.list": "0.045", "seo.domains.ranked_keywords.list": "0.065",
           "google.domains.ads.list": "0.002", "meta.ads.search": "0.002", "reddit.posts.search": "0.002", "x.posts.search": "0.002", "youtube.videos.search": "0.001", "trustpilot.companies.reviews.list": "0.002",
-          "chatgpt.answers.get": "0.00216", "google_search.ai_overviews.get": "0.00192"}
+          "g2.products.reviews.list": "0.003", "google_search.results.search": "0.0009", "seo.keywords.metrics.list": "0.045", "chatgpt.answers.get": "0.00216", "google_search.ai_overviews.get": "0.00192"}
 
 
 def site(domain, visits=1000):
@@ -271,6 +272,105 @@ class Scripts(Base):
         self.assertEqual({x["source"] for x in service.asked}, {"skill.competitor-teardown"})
 
 
+def complaints(one, _=None):
+    """Two products in reviews and posts. Acme has two G2 pages nobody can be sure of; Kit is also a word."""
+    path, params = one["path"].replace("-", "_"), one["params"]
+    if path == "trustpilot/companies/reviews/list":
+        who = params["domain"].split(".")[0]
+        review = lambda n, title, text, day: {"url": f"https://trustpilot/{who}{n}", "title": title, "text": text, "rating": 1, "published_at": f"2026-12-{day:02d}T00:00:00Z"}
+        return ok({"items": [review(1, "Charged", "They charged me after I left, ticket 6790671, mail jo@x.com", 1), review(2, "Again", "They charged me twice in one month and nobody answered me for weeks, so I left", 20),
+                             review(3, "Reposted", "They charged me twice in one month and nobody answered me for weeks, so I left", 21)] if who == "acme" else []})
+    if path == "reddit/posts/search":
+        return ok({"items": [{"url": f"https://reddit/{params['query'][:4].strip()}{n}", "title": title, "text": text, "published_at": f"2026-11-{n + 1:02d}T00:00:00Z"} for n, (title, text) in enumerate(
+            [("Leaving Acme", "Acme charged me for a seat I removed"), ("I built an Acme alternative", "Acme charged me too much, so I made my own, see u/maker")] if "Acme" in params["query"] else [("New kitchen", "which kitchen should I buy, any ideas"), ("KIT or Trier", "which university is better for me")])]})
+    if path == "google_search/results/search":
+        slugs = ["acme-corp-billing", "acme-corp-email"] if "Acme" in params["query"] else ["kit"]
+        return ok({"items": [{"url": f"https://www.g2.com/products/{x}/reviews"} for x in slugs] if params["query"].startswith("site:") else [{"url": "https://www.rank.com/a"}]}, "0.0009")
+    if path == "g2/products/reviews/list":
+        return ok({"items": [{"url": f"https://g2/{params['id']}", "dislikes": "Nothing comes to mind really", "likes": "Never charged me by mistake", "rating": 5, "published_at": "2026-10-01T00:00:00Z"}]}, "0.003")
+    if path == "seo/keywords/metrics/list":
+        return ok({"items": [{"keyword": "acme alternative", "volume": 390}, {"keyword": "billing tool cancel anytime", "volume": None}]}, "0.045")
+    return {"code": "not_found", "message": "none", "charged": False, "retry": "no"}
+
+
+class PainPoints(Base):
+    PRODUCTS = ["Acme=acme.com", "Kit=kit.com"]
+
+    def groups(self, *more, **change):
+        group = {"pain": "Charged after leaving", "ids": ["T1", "T2", "R1", "R2"], "quotes": {"T1": "They charged me after I left"}, "against": {"G1": "Never charged me by mistake"},
+                 "words": {"Acme alternative": "same", "billing tool cancel anytime": "same"}, "hypothesis": "A guess", "next": "Ask ten people", **change}
+        (self.work / "pain-points/groups.json").write_text(json.dumps([group, *more]), "utf-8")
+
+    def test_both_steps(self):
+        service = self.service(complaints)
+        code, said = self.run_script(PAINS, *self.PRODUCTS, service=service)
+        self.assertEqual(code, 0, said)
+        self.assertIn("Acme may be one of these on G2: acme-corp-billing, acme-corp-email", said)
+        read = json.loads((self.work / "pain-points/complaints.json").read_text("utf-8"))["complaints"]
+        self.assertEqual([r["id"] for r in read], ["T1", "T2", "R1", "R2", "G1", "R3"])  # the repost and the kitchen are gone
+        self.assertFalse([x for x in ("6790671", "jo@x.com", "u/maker") if x in (self.work / "pain-points/complaints.md").read_text("utf-8")])
+        before = len(service.asked)
+        self.assertEqual(self.run_script(PAINS, *self.PRODUCTS, "--g2", "acme.com=acme-corp-email", service=service)[0], 0)
+        self.assertEqual([x["params"] for x in service.asked[before:]], [{"id": "acme-corp-email"}])
+        self.assertEqual(self.run_script(PAINS, *self.PRODUCTS, service=service)[0], 0)
+
+        self.groups({"off_topic": ["R3"], "makers": ["R2"]})
+        code, said = self.run_script(PAINS, "--groups", "--lang", "en", service=service)
+        self.assertEqual(code, 0, said)
+        words = (self.work / "pain-points/report.md").read_text("utf-8")
+        self.assertIn("5 posts and reviews (Acme 4, Kit 1)", words)
+        self.assertIn("| Charged after leaving | 3 | Acme 3/4 |", words)
+        self.assertIn("not counted: [R2]", words)
+        self.assertRegex(words, r"another product\*\*\s+- “Never charged me by mistake”")  # Kit's reviewer says nothing about Acme
+        self.assertIn("same product**: nobody read here says so", words)
+        self.assertIn("G2 page not matched", words)
+        self.assertRegex(words, r"\$0\.0\d+; the AI that did the grouping is not in that")
+        self.assertEqual([(r["Search word"], r["What it asks"], r["Searches a month (US)"]) for r in self.rows("pain-points/demand.csv")],
+                         [("billing tool cancel anytime", "asks for this, no product named", "no figure"), ("acme alternative", "wants to replace a product by name", "390")])
+        evidence = self.rows("pain-points/evidence.csv")
+        self.assertEqual([(r["id"], r["Who"], r["Link"]) for r in evidence][-1], ("R2", "promotes their own tool", "https://reddit/Acme1"))
+        self.assertNotIn("nobody answered", (self.work / "pain-points/evidence.csv").read_text("utf-8"))
+        before = len(service.asked)
+        self.assertEqual(self.run_script(PAINS, "--groups", service=service)[0], 0)
+        self.assertEqual(len(service.asked), before)
+        self.assertEqual({x["source"] for x in service.asked}, {"skill.pain-point-finder"})
+
+    def test_a_group_that_does_not_hold_is_refused_before_anything_is_spent(self):
+        service = self.service(complaints)
+        self.run_script(PAINS, *self.PRODUCTS, service=service)
+        before = len(service.asked)
+        for change, reason in [({"quotes": {"T1": "They charged me after I stayed"}}, "word for word"), ({"ids": ["T1", "T99"]}, "nothing is numbered T99"), ({"quotes": {}}, 'no "quotes"'), ({"next": ""}, 'no "next"'),
+                               ({"hypothesis": ""}, 'no "hypothesis"'), ({"words": ["billing tool"]}, "gives each word its kind"), ({"words": {"billing tool": "generic"}}, "same or near")]:
+            self.groups(**change)
+            code, said = self.run_script(PAINS, "--groups", "--lang", "en", service=service)
+            self.assertEqual(code, 1, change)
+            self.assertIn(reason, said)
+        self.groups({"off_topic": ["T1"]})
+        self.assertIn("also in a group", self.run_script(PAINS, "--groups", "--lang", "en", service=service)[1])
+        self.assertEqual(len(service.asked), before)
+
+    def test_quote_limit_and_no_key_cost_nothing(self):
+        service = self.service(complaints)
+        for more, key in ((["--plan"], None), ([], None), (["--max-spend", "0.01"], "secret")):
+            _, said = self.run_script(PAINS, *self.PRODUCTS, "--lang", "en", *more, service=service, key=key)
+            self.assertIn("Step 1: at most $0.0158", said)
+        service.balance = "0.001"
+        self.assertIn("not enough", self.run_script(PAINS, *self.PRODUCTS, "--lang", "en", service=service)[1])
+        self.assertEqual(service.asked, [])
+
+    def test_a_dropped_answer_is_asked_for_again_under_the_same_number(self):
+        down = [True]
+        service = self.service(lambda one, _: None if down[0] and one["path"].startswith("reddit") else complaints(one))
+        code, said = self.run_script(PAINS, *self.PRODUCTS, "--lang", "en", service=service)
+        self.assertEqual(code, 1, said)
+        self.assertIn("Run the same command again for those alone", said)
+        first, down[0] = {x["token"] for x in service.asked if x["path"].startswith("reddit")}, False
+        before = len(service.asked)
+        self.assertEqual(self.run_script(PAINS, *self.PRODUCTS, service=service)[0], 0)
+        again = [x for x in service.asked[before:] if x["token"]]
+        self.assertEqual(({x["path"] for x in again}, {x["token"] for x in again}), ({"reddit/posts/search"}, first))
+
+
 class NewAccount(Base):
     """A new account: two calls at once, sixty requests a minute. Nothing is lost to it."""
 
@@ -302,6 +402,18 @@ class NewAccount(Base):
         code, said = self.run_script(TEARDOWN, "acme.com", "--cn", "甲", *[x for n in range(5) for x in ("--ask", f"question {n}")], service=service)
         self.assertEqual(code, 0, said)
         self.assertNotIn("Not fetched", said)
+
+    def test_five_products_and_thirty_words(self):
+        service = self.trial(complaints)
+        code, said = self.run_script(PAINS, "Acme=acme.com", "Kit=kit.com", "c.com", "d.com", "e.com", service=service)
+        self.assertEqual(code, 0, said)
+        group = {"pain": "p", "ids": ["T1"], "quotes": {"T1": "They charged me"}, "words": {f"word {n}": "same" for n in range(30)}, "hypothesis": "h", "next": "n"}
+        (self.work / "pain-points/groups.json").write_text(json.dumps([group]), "utf-8")
+        code, said = self.run_script(PAINS, "--groups", service=service)
+        self.assertEqual(code, 0, said)
+        self.assertNotIn("Not fetched", said)
+        tokens = Counter(x["token"] for x in service.asked if x["token"])
+        self.assertEqual(max(tokens.values()), 1)
 
     def test_a_crowded_account_is_waited_for(self):
         service = self.trial()  # another program on the same key takes one of its two places

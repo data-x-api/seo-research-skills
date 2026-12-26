@@ -1,0 +1,176 @@
+[
+ {
+  "pain": "Nobody to talk to when something breaks: a chatbot, or no answer",
+  "ids": [
+   "T3",
+   "T6",
+   "T9",
+   "T10",
+   "T11",
+   "T14",
+   "T15",
+   "T19",
+   "T22",
+   "T23",
+   "T24",
+   "T25",
+   "T40"
+  ],
+  "quotes": {
+   "T15": "Their support is mostly AI-driven and doesn't help.",
+   "T24": "I just had to take a lot of time fighting with AI to find actual support.",
+   "T9": "some clients couldn't book meetings because of an error, i asked for assistance, its been more than a month"
+  },
+  "against": {
+   "G41": "has amazing support",
+   "G57": "it's good to know our support is really supporting us"
+  },
+  "words": {
+   "scheduling software with phone support": "same",
+   "calendly customer service": "same",
+   "acuity scheduling customer service": "same"
+  },
+  "next": "Ask ten people who run their bookings on one of these what a same-day answer would be worth to them a month, before showing any price. Take it further only if three or more name a sum on their own.",
+  "hypothesis": "Some one-person businesses would pay more for a scheduler where a person answers the same day."
+ },
+ {
+  "pain": "Still charged after pausing, leaving or trying to cancel",
+  "ids": [
+   "T2",
+   "T7",
+   "T12",
+   "T16",
+   "T25",
+   "T28",
+   "G21"
+  ],
+  "quotes": {
+   "T12": "I paused my service five months ago. They kept charging me anyway.",
+   "T16": "When that email is deactivated, there is no alternative.",
+   "T25": "I’m going to have to cancel my credit card and get a new credit card issued in order to stop these payments."
+  },
+  "against": {},
+  "words": {
+   "cancel calendly subscription": "same",
+   "how to cancel acuity scheduling": "same"
+  },
+  "next": "Put the pause and the end date on your pricing page for half the visitors for four weeks, and compare how many start a trial. No difference: keep it as good manners, not as a selling point.",
+  "hypothesis": "A one-click pause and an end date in plain sight would win over people who have been charged after leaving."
+ },
+ {
+  "pain": "The useful parts sit behind the paid plan, or cost too much for a one-person business",
+  "ids": [
+   "G3",
+   "G4",
+   "G5",
+   "G19",
+   "R4",
+   "R8",
+   "R9",
+   "T21",
+   "T33",
+   "G25",
+   "G31"
+  ],
+  "quotes": {
+   "G3": "The free plan allows only one active event type",
+   "G19": "Removing branding and adding advanced integrations or custom routing forms requires a paid subscription",
+   "T21": "Generally good system but very expensive for what it is."
+  },
+  "against": {
+   "G23": "it's free with my Squarespace subscription"
+  },
+  "words": {
+   "free calendly alternative": "same",
+   "calendly pricing": "same",
+   "acuity scheduling pricing": "same",
+   "free appointment scheduling software": "same"
+  },
+  "next": "Show a page with exactly that free plan to 100 visitors who look for free scheduling software and count sign-ups that reach a second event type. Set the number you need before you start.",
+  "hypothesis": "Freelancers who need two or three event types would move for a free plan that has them."
+ },
+ {
+  "pain": "Down during working hours, with no word on when it is back",
+  "ids": [
+   "T6",
+   "T31",
+   "T32",
+   "T33",
+   "R20"
+  ],
+  "quotes": {
+   "T32": "\"Down for maintenance\" during the workday?",
+   "T31": "Losing customers because the booking software has been down all day is incredibly frustrating"
+  },
+  "against": {
+   "G42": "It has been reliable for me.",
+   "G16": "Calendly reliably handles my daily bookings without issues"
+  },
+  "words": {
+   "acuity scheduling down": "same",
+   "calendly down": "same"
+  },
+  "next": "Watch both public status pages for a month and count the outages in US business hours before using reliability as an argument.",
+  "hypothesis": "Most of this was one outage; it may not say anything lasting about reliability."
+ },
+ {
+  "pain": "Text reminders were taken away or made opt-in, and clients miss appointments",
+  "ids": [
+   "T26",
+   "T27",
+   "R23"
+  ],
+  "quotes": {
+   "R23": "I’m literally looking for another booking system",
+   "T27": "SMS appointment reminders for me and my team are being discontinued"
+  },
+  "against": {},
+  "words": {
+   "appointment reminder text service": "near",
+   "appointment scheduling software with text reminders": "same",
+   "sms appointment reminders": "near"
+  },
+  "next": "Ask five salon owners how many appointments they missed last month and what they use for reminders. Take it further if three would switch for texts that need no opt-in each time, and check the law on consent first.",
+  "hypothesis": "Hairdressers and others who lose money on missed appointments would change scheduler to keep automatic texts."
+ },
+ {
+  "pain": "A clock change moves booked appointments to the wrong hour",
+  "ids": [
+   "T5",
+   "T30"
+  ],
+  "quotes": {
+   "T5": "I had to spend 4 hours of my day off manually fixing and rescheduling every single appointment"
+  },
+  "against": {},
+  "words": {
+   "calendly wrong time zone": "same"
+  },
+  "next": "Run your own product through the next clock change with a test calendar. Two voices are a check to pass, not a reason anyone buys.",
+  "hypothesis": "A clock change can break bookings in any scheduler, yours included."
+ },
+ {
+  "pain": "They want to host it themselves",
+  "ids": [
+   "R1",
+   "R3"
+  ],
+  "quotes": {
+   "R3": "I’d rather switch to something open source if it’s not a pain to run."
+  },
+  "against": {},
+  "words": {
+   "open source calendly alternative": "same",
+   "self hosted scheduling software": "same"
+  },
+  "next": "Read the open issues of the projects on the first page below and count how many different people ask for team features. Talk to five of them before building.",
+  "hypothesis": "There are teams who would run an open source scheduler themselves if it had team features."
+ },
+ {
+  "makers": [
+   "R4",
+   "R8",
+   "R9"
+  ]
+ }
+]

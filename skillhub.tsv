@@ -1,2 +1,3 @@
 competitor-teardown	dataxapi-competitor-teardown	竞品分析	当用户需要拆解一个竞争对手的网站时使用。给一个网址，查它的流量从哪来、靠哪些搜索词和页面、在投什么广告、用户怎么评价、AI 推不推荐它，出一份带原文链接的报告。
 bulk-website-traffic	dataxapi-bulk-website-traffic	网站流量查询	当用户需要查一个或一批网站的流量时使用。给 1 到 100 个网址，每站一行，写出月访问量、三个月走势、主要国家、渠道占比和 AI 带来的占比，可导出 Excel。
+pain-point-finder	dataxapi-pain-point-finder	差评找机会	当用户想知道同类产品的用户在抱怨什么、想从差评里找产品机会时使用。给 1 到 5 个产品，取 Trustpilot、G2、Reddit 上的差评和帖子，归成痛点，逐条核对原话和出处，写明反例和待验证的假设，再查有没有人搜。
