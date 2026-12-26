@@ -184,7 +184,7 @@ def gather(args, products, api, out):
         lines.append(f"## {name}")
         lines += [f"**{row['id']}** {row['source']} {row['date']}{f' {row_stars(row)}' if row['stars'] else ''}: {cut(row['text'], 900)}" + (f"\n  + {say('likes', '喜欢')}: {cut(row['likes'], 300)}" if row["likes"] else "") for row in rows if row["product"] == name]
     dx.write(out / "complaints.md", "\n\n".join(lines) + "\n")
-    print(say(f"\n{len(rows)} complaints read, charged {usd(api.spent)}, {time.time() - began:.0f} seconds. Next: read {out}/complaints.md and write {out}/groups.json (SKILL.md, step 3), then run it with --groups.",
+    print(say(f"\n{len(rows)} posts and reviews read, charged {usd(api.spent)}, {time.time() - began:.0f} seconds. Next: read {out}/complaints.md and write {out}/groups.json (SKILL.md, step 3), then run it with --groups.",
               f"\n取到 {len(rows)} 条，扣了 {usd(api.spent)}，用了 {time.time() - began:.0f} 秒。接下来读 {out}/complaints.md，按 SKILL.md 第 3 步写好 {out}/groups.json，再加 --groups 跑一次。"))
     for each in [*absent, *hints]:
         print(f"  {each}")
