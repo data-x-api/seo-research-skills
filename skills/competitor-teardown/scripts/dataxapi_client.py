@@ -12,6 +12,7 @@ import io
 import json
 import os
 import re
+import signal
 import sqlite3
 import sys
 import threading
@@ -53,6 +54,17 @@ class Stop(Exception):
 
 class Missed(Exception):
     """This one did not come back this time; run the same command again for it."""
+
+
+def run(main):
+    """Runs a script. Stopped by hand or by a time limit, it says so; what came back is kept."""
+    signal.signal(signal.SIGTERM, signal.default_int_handler)
+    try:
+        code = main()
+    except KeyboardInterrupt:
+        print(say("Stopped. Run the same command again to go on; nothing is paid for twice.", "停下了。用同一条命令再跑，会接着来，不会重复扣钱。"), file=sys.stderr)
+        code = 130
+    sys.exit(code)
 
 
 def usd(amount):

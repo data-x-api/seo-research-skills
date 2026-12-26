@@ -16,7 +16,6 @@ import argparse
 import csv
 import io
 import json
-import signal
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -251,5 +250,4 @@ def main():
 
 
 if __name__ == "__main__":
-    signal.signal(signal.SIGTERM, signal.default_int_handler)  # cut off by a time limit: what came back is kept
-    sys.exit(main())
+    dx.run(main)

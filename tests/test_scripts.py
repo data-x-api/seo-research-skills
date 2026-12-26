@@ -47,7 +47,7 @@ class Service(ThreadingHTTPServer):
     def __init__(self, answer):
         super().__init__(("127.0.0.1", 0), Handler)
         self.answer, self.asked, self.lock = answer, [], threading.Lock()
-        self.balance, self.rate, self.takes, self.flying, self.times, self.refused = "5", {"per_minute": 6000, "concurrent": 20}, 0, 0, [], 0
+        self.balance, self.rate, self.takes, self.flying, self.times, self.refused, self.heard = "5", {"per_minute": 6000, "concurrent": 20}, 0, 0, [], 0, False
         threading.Thread(target=self.serve_forever, daemon=True).start()
 
 
@@ -75,6 +75,7 @@ class Handler(BaseHTTPRequestHandler):
         self.do_GET()
 
     def do_GET(self):
+        self.server.heard = True
         url = urlsplit(self.path)
         path = url.path.replace("/v1/", "", 1)
         body = self.rfile.read(int(self.headers.get("Content-Length") or 0))
@@ -414,6 +415,25 @@ class NewAccount(Base):
         self.assertNotIn("Not fetched", said)
         tokens = Counter(x["token"] for x in service.asked if x["token"])
         self.assertEqual(max(tokens.values()), 1)
+
+    def test_stopped_halfway_or_before_it_began_says_so_and_goes_on(self):
+        service = self.trial()
+        service.takes = 0.15
+        sites, env = [f"s{n}.com" for n in range(12)], {"PATH": os.environ["PATH"], "HOME": str(self.work), "no_proxy": "*", "PYTHONDONTWRITEBYTECODE": "1", "LANG": "en_US.UTF-8", "TEST_SERVICE": f"http://127.0.0.1:{service.server_port}", "SPEED": str(SPEED), "DATAXAPI_API_KEY": "secret"}
+        for enough in (0, 3):  # at its first request, the price; then with three sites asked for
+            service.heard = False
+            script = subprocess.Popen([sys.executable, "-c", SWAP, str(TRAFFIC), *sites], cwd=self.work, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            until = time.monotonic() + 20
+            while (len(service.asked) < enough or not service.heard) and time.monotonic() < until:
+                time.sleep(0.01)
+            script.terminate()
+            said = script.communicate(timeout=30)[0]
+            self.assertNotIn("Traceback", said)
+            self.assertRegex(said, "(?i)stopped|same command")
+            self.assertLess(len({x["token"] for x in service.asked}), 12)
+        self.assertEqual(self.run_script(TRAFFIC, *sites, service=service)[0], 0)
+        self.assertEqual(len({x["token"] for x in service.asked}), 12)  # one number a site, so one charge a site
+        self.assertEqual(sum(bool(r["monthly_visits"]) for r in self.rows()), 12)
 
     def test_a_crowded_account_is_waited_for(self):
         service = self.trial()  # another program on the same key takes one of its two places

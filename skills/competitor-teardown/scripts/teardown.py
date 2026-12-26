@@ -19,7 +19,6 @@ import html
 import json
 import re
 import shlex
-import signal
 import sys
 import time
 from collections import Counter
@@ -588,5 +587,4 @@ def main():
 
 
 if __name__ == "__main__":
-    signal.signal(signal.SIGTERM, signal.default_int_handler)
-    sys.exit(main())
+    dx.run(main)
