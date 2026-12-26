@@ -1,0 +1,70 @@
+# 对手的客户是从哪来的？给 AI 用的竞品和网站流量调研技能
+
+**[English](README.md)**
+
+装进 Claude Code、Codex、Cursor、WorkBuddy 这类 AI 里，说一句话就能跑；每个技能就是一个 Python 脚本，自己跑也行。
+
+| 技能 | 你给什么 | 拿到什么 | 多少钱 |
+|---|---|---|---|
+| [看透一个对手](skills/competitor-teardown/SKILL.md) | 一个对手的网址 | 一页报告：访客从哪来、靠哪些词和页面、在投什么广告、别人夸什么骂什么、AI 推不推荐它 | 约 $0.15；快查版 $0.03 |
+| [批量看站](skills/bulk-website-traffic/SKILL.md) | 1 到 100 个网址 | 每站一行：月访问量、三个月走势、国家、渠道、AI 带来的占比，可加域名权重（DR）和美国自然搜索流量 | 每站 $0.002 |
+
+每个数、每句原话都带原链接。装了 Python 3.9 就能用。数据来自 [DataXAPI](https://dataxapi.com/zh/?ref=gh-seo-research-skills)，按次付费，失败不收费。
+
+```bash
+npx skills add data-x-api/seo-research-skills
+```
+
+[领 Key](https://dataxapi.com/zh/signin/?button=gh-seo-research-skills)，不用绑卡。试用额度够快查 3 个对手，或者查 50 个网站的流量。
+
+## 装好以后这样说
+
+> 帮我拆一下 notion.com：它的客户从哪来，大家在抱怨什么？国内也查一下。
+
+> 这是我名单里的 80 个网站，每行加上月访问量和第一国家，顺序别动。
+
+它会先报最多花多少，你同意了才跑，不会超。
+
+## 跑出来是这样
+
+2026-12-26 拆的 Notion，带小红书和抖音：18 次调用，$0.18316，60 秒。[直接看](examples/competitor-teardown/teardown-notion.com/report.md)，或下载[网页版](examples/competitor-teardown/teardown-notion.com/report.html)。下面五段是脚本取来排好的，最上面的结论是 AI 看完写的。
+
+![Notion 报告的开头：结论，然后是流量](examples/img/notion-report.png)
+
+同一天查的 12 家中文科技媒体，一共 $0.024，14 秒。[全表在这](examples/bulk-website-traffic/chinese-tech-media/sites.md)，前五行：
+
+| 网站 | 月访问量 | 三个月 | 主要国家和地区 | 自然搜索 | 直接访问 | AI 带来的 |
+| --- | ---: | ---: | --- | ---: | ---: | ---: |
+| sspai.com | 195 万 | +3% | CN 85.4%、US 7.7%、HK 2.8% | 21.4% | 64.1% | 0.1% |
+| 36kr.com | 250 万 | -8% | CN 71.2%、US 12.5%、HK 4.7% | 37.1% | 44.5% | 0.5% |
+| ithome.com | 838 万 | -13% | CN 91.3%、US 2.4%、TW 1.6% | 13.9% | 74.4% | 0.2% |
+| juejin.cn | 336 万 | -11% | CN 86.8%、HK 4.5%、US 3.7% | 43.3% | 43.6% | 0.3% |
+| v2ex.com | 729 万 | +28% | CN 69.8%、US 13.7%、HK 9.5% | 15.6% | 77.0% | 0.5% |
+
+## 不用 AI，自己跑
+
+```bash
+git clone https://github.com/data-x-api/seo-research-skills && cd seo-research-skills
+cp .env.example .env          # 把 Key 填进去
+
+# 先看最多花多少：不花钱，没有 Key 也能看
+python3 skills/competitor-teardown/scripts/teardown.py notion.com --brand Notion --cn Notion --lang zh --plan \
+  --ask "best note taking app for teams" --versus "Obsidian,飞书,语雀"
+
+# 去掉 --plan 就开始，跑完打开 teardown-notion.com/report.html
+# 先快看一眼就加 --quick，约 $0.03，不含流量最多的页面和长词表
+python3 skills/bulk-website-traffic/scripts/site_traffic.py --lang zh --file sites.csv
+```
+
+Windows 上把 `python3` 换成 `py`，`cp` 换成 `copy`。中途断了，原样再跑一次就接着来，一天之内同一条不会扣两次。
+
+`--cn` 后面写国内用户怎么叫它，会多查小红书和抖音各一页，多 $0.04。国内没人聊的牌子不用加。
+
+## 这些数怎么看
+
+- **访问量、国家、渠道**：对整个网站的估算，登录后的页面、客户建的页面都算在里面。小站估得粗。自己的网站以自己的统计后台为准。
+- **美国自然搜索流量**：对其中一部分的估算，算法不同，不要拿来相减。
+- **空着的格**是没查到，旁边写了原因，不会写成 0。
+- **AI 的回答**每次都会变，每个问题只问了一次。
+
+更多：[网站流量接口](https://dataxapi.com/zh/apis/similarweb/?ref=gh-seo-research-skills) · [全部接口和价格](https://dataxapi.com/zh/pricing/?ref=gh-seo-research-skills) · MIT 许可

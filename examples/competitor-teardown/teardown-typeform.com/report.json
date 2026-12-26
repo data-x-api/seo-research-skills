@@ -1,0 +1,1192 @@
+{
+ "title": "Teardown of typeform.com",
+ "lang": "en",
+ "site": "typeform.com",
+ "brand": "Typeform",
+ "charged_usd": "0.14316",
+ "about": "Read 2026-12-26 15:07 UTC through DataXAPI, 16 calls, $0.14316. Traffic and search figures are estimates; quotes are other people's words.",
+ "sections": [
+  {
+   "title": "1. How much traffic, and from where",
+   "blocks": [
+    {
+     "kind": "tiles",
+     "tiles": [
+      [
+       "Visits a month",
+       "28.1M",
+       "2026-11"
+      ],
+      [
+       "Over three months",
+       "-7%",
+       "2026-09 → 2026-11"
+      ],
+      [
+       "Sent by AI assistants",
+       "0.4%",
+       "about 120.6K visits"
+      ],
+      [
+       "Google organic, US",
+       "79.3K",
+       "visits a month, another method"
+      ]
+     ]
+    },
+    {
+     "kind": "bars",
+     "title": "Visits by month",
+     "rows": [
+      [
+       "2026-09",
+       30398504,
+       "30.4M"
+      ],
+      [
+       "2026-10",
+       29136880,
+       "29.1M"
+      ],
+      [
+       "2026-11",
+       28141707,
+       "28.1M"
+      ]
+     ]
+    },
+    {
+     "kind": "bars",
+     "title": "How visitors arrive",
+     "rows": [
+      [
+       "Direct",
+       0.5129654315731305,
+       "51.3%"
+      ],
+      [
+       "Referrals",
+       0.16920206456857823,
+       "16.9%"
+      ],
+      [
+       "Email",
+       0.09419711052678396,
+       "9.4%"
+      ],
+      [
+       "Organic social",
+       0.05718045713943876,
+       "5.7%"
+      ],
+      [
+       "Display ads",
+       0.04876943581299145,
+       "4.9%"
+      ],
+      [
+       "Organic search",
+       0.04275384301876339,
+       "4.3%"
+      ],
+      [
+       "Paid social",
+       0.03971285966520353,
+       "4.0%"
+      ],
+      [
+       "Paid search",
+       0.028970665857035872,
+       "2.9%"
+      ],
+      [
+       "AI assistants",
+       0.004285928996970834,
+       "0.4%"
+      ],
+      [
+       "Affiliates",
+       0.0019622028411035186,
+       "0.2%"
+      ]
+     ]
+    },
+    {
+     "kind": "bars",
+     "title": "Top countries",
+     "rows": [
+      [
+       "United States",
+       0.32027182954313366,
+       "32.0%"
+      ],
+      [
+       "United Kingdom",
+       0.09173815214502294,
+       "9.2%"
+      ],
+      [
+       "France",
+       0.04557032749357332,
+       "4.6%"
+      ],
+      [
+       "Brazil",
+       0.04256115005117493,
+       "4.3%"
+      ],
+      [
+       "Spain",
+       0.03976042128807228,
+       "4.0%"
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Visits, countries and channels are estimates for the whole site. The Google figure is an estimate of one part of it, by another method: do not subtract one from the other."
+    },
+    {
+     "kind": "table",
+     "title": "Sites its visitors also look at",
+     "head": [
+      "Site",
+      "Similarity",
+      "What it is"
+     ],
+     "rows": [
+      [
+       {
+        "text": "calendly.com",
+        "url": "https://calendly.com"
+       },
+       "54%",
+       "Calendly is the modern scheduling platform that makes “finding time” a breeze. When connecting is easy, your…"
+      ],
+      [
+       {
+        "text": "airtable.com",
+        "url": "https://airtable.com"
+       },
+       "52%",
+       "Airtable is the AI-native platform for building trusted AI apps to accelerate business operations and deploy…"
+      ],
+      [
+       {
+        "text": "figma.com",
+        "url": "https://figma.com"
+       },
+       "52%",
+       "Figma is the leading collaborative design tool for building meaningful products. Seamlessly design,…"
+      ],
+      [
+       {
+        "text": "notion.so",
+        "url": "https://notion.so"
+       },
+       "52%",
+       "A tool that connects everyday work into one space. It gives you and your teams AI tools—search, writing,…"
+      ],
+      [
+       {
+        "text": "skool.com",
+        "url": "https://skool.com"
+       },
+       "51%",
+       "Skool is a community platform. You can discover communities or create your own. Some are free, some paid.…"
+      ],
+      [
+       {
+        "text": "techcrunch.com",
+        "url": "https://techcrunch.com"
+       },
+       "50%",
+       "TechCrunch | Reporting on the business of technology, startups, venture capital funding, and Silicon Valley"
+      ],
+      [
+       {
+        "text": "surveymonkey.com",
+        "url": "https://surveymonkey.com"
+       },
+       "49%",
+       "Easily create surveys and forms with AI and templates for employee and customer feedback, market research,…"
+      ],
+      [
+       {
+        "text": "upwork.com",
+        "url": "https://upwork.com"
+       },
+       "47%",
+       "upwork connects businesses with freelancers, independent talent, and agencies around the globe. where…"
+      ]
+     ],
+     "right": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "title": "2. Which words and pages bring search traffic",
+   "blocks": [
+    {
+     "kind": "table",
+     "title": "Pages with the most search traffic (Google, US)",
+     "head": [
+      "Page",
+      "Visits a month",
+      "Words it ranks for",
+      "In the top 3"
+     ],
+     "rows": [
+      [
+       {
+        "text": "typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       },
+       "70.2K",
+       "39",
+       "13"
+      ],
+      [
+       {
+        "text": "typeform.com/",
+        "url": "https://www.typeform.com/"
+       },
+       "11.9K",
+       "397",
+       "41"
+      ],
+      [
+       {
+        "text": "admin.typeform.com/",
+        "url": "https://admin.typeform.com/"
+       },
+       "6,434",
+       "36",
+       "11"
+      ],
+      [
+       {
+        "text": "typeform.com/blog/30-random-questions-to-ask-fun-deep-and-conversation",
+        "url": "https://www.typeform.com/blog/30-random-questions-to-ask-fun-deep-and-conversation"
+       },
+       "3,835",
+       "130",
+       "14"
+      ],
+      [
+       {
+        "text": "typeform.com/blog/types-of-questions",
+        "url": "https://www.typeform.com/blog/types-of-questions"
+       },
+       "3,037",
+       "177",
+       "47"
+      ],
+      [
+       {
+        "text": "typeform.com/forms",
+        "url": "https://www.typeform.com/forms"
+       },
+       "2,760",
+       "423",
+       "62"
+      ],
+      [
+       {
+        "text": "typeform.com/blog/black-facts",
+        "url": "https://www.typeform.com/blog/black-facts"
+       },
+       "1,989",
+       "350",
+       "103"
+      ],
+      [
+       {
+        "text": "typeform.com/test-maker",
+        "url": "https://www.typeform.com/test-maker"
+       },
+       "1,133",
+       "435",
+       "35"
+      ],
+      [
+       {
+        "text": "typeform.com/blog/qualitative-survey-questions-examples-for-richer-answers",
+        "url": "https://www.typeform.com/blog/qualitative-survey-questions-examples-for-richer-answers"
+       },
+       "642",
+       "185",
+       "16"
+      ],
+      [
+       {
+        "text": "typeform.com/blog/user-experience-survey-questions",
+        "url": "https://www.typeform.com/blog/user-experience-survey-questions"
+       },
+       "514",
+       "54",
+       "20"
+      ],
+      [
+       {
+        "text": "community.typeform.com/coffee-talk-40/wednesday-work-memes-16163",
+        "url": "https://community.typeform.com/coffee-talk-40/wednesday-work-memes-16163"
+       },
+       "364",
+       "54",
+       "4"
+      ],
+      [
+       {
+        "text": "typeform.com/blog/likert-scale-surveys",
+        "url": "https://www.typeform.com/blog/likert-scale-surveys"
+       },
+       "363",
+       "369",
+       "4"
+      ]
+     ],
+     "right": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Of the traffic of the 97 words read, 14.8% comes from searches for its own name; the rest are words anyone could compete for."
+    },
+    {
+     "kind": "table",
+     "title": "Words that bring traffic, its own name left out (Google, US)",
+     "head": [
+      "Word",
+      "Rank",
+      "Searches a month",
+      "Difficulty",
+      "Visits it brings",
+      "Page"
+     ],
+     "rows": [
+      [
+       "dichotomous question example",
+       1,
+       "301.0K",
+       0,
+       "50.6K",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "formulate a dichotomous question with accompanying instruction",
+       1,
+       "74.0K",
+       0,
+       "6,843",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "questions",
+       5,
+       "550.0K",
+       9,
+       "3,013",
+       {
+        "text": "/blog/30-random-questions-to-ask-fun-deep-and-conversation",
+        "url": "https://www.typeform.com/blog/30-random-questions-to-ask-fun-deep-and-conversation"
+       }
+      ],
+      [
+       "forms",
+       24,
+       "550.0K",
+       54,
+       "2,699",
+       {
+        "text": "/",
+        "url": "https://www.typeform.com/"
+       }
+      ],
+      [
+       "type your answer here",
+       1,
+       "5,400",
+       5,
+       "2,166",
+       {
+        "text": "/build-your-typeform-7/remove-type-your-answer-here-from-short-text-5535",
+        "url": "https://community.typeform.com/build-your-typeform-7/remove-type-your-answer-here-from-short-text-5535"
+       }
+      ],
+      [
+       "example of a dichotomous question",
+       2,
+       "301.0K",
+       0,
+       "1,746",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "examples of dichotomous questions",
+       2,
+       "301.0K",
+       0,
+       "1,746",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "dichotomous questionnaire example",
+       1,
+       "40.5K",
+       0,
+       "1,725",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "dichotomous questionnaire sample",
+       3,
+       "301.0K",
+       0,
+       "1,333",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "dichotomous survey questions examples",
+       3,
+       "60.5K",
+       0,
+       "1,150",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "dichotomous questions examples",
+       3,
+       "301.0K",
+       0,
+       "954",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "dichotomous survey questions",
+       3,
+       "49.5K",
+       0,
+       "883",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "form builder online",
+       1,
+       "9,900",
+       70,
+       "845",
+       {
+        "text": "/forms",
+        "url": "https://www.typeform.com/forms"
+       }
+      ],
+      [
+       "survey questions",
+       3,
+       "49.5K",
+       32,
+       "784",
+       {
+        "text": "/blog/types-of-questions",
+        "url": "https://www.typeform.com/blog/types-of-questions"
+       }
+      ],
+      [
+       "online form builder",
+       2,
+       "9,900",
+       87,
+       "748",
+       {
+        "text": "/forms",
+        "url": "https://www.typeform.com/forms"
+       }
+      ],
+      [
+       "dichotomous questions example",
+       4,
+       "301.0K",
+       0,
+       "715",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "example of dichotomous question",
+       5,
+       "301.0K",
+       0,
+       "710",
+       {
+        "text": "/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one",
+        "url": "https://www.typeform.com/blog/what-is-a-dichotomous-question-examples-and-when-to-ask-one"
+       }
+      ],
+      [
+       "videoask",
+       1,
+       "1,900",
+       1,
+       "610",
+       {
+        "text": "/blog/introducing-videoask",
+        "url": "https://www.typeform.com/blog/introducing-videoask"
+       }
+      ],
+      [
+       "multiple choice test sample",
+       15,
+       "74.0K",
+       7,
+       "599",
+       {
+        "text": "/templates/multiple-choice-test-form-template",
+        "url": "https://www.typeform.com/templates/multiple-choice-test-form-template"
+       }
+      ],
+      [
+       "can choose more than one answer",
+       8,
+       "135.0K",
+       0,
+       "584",
+       {
+        "text": "/hc/en-us/articles/360052409312-Multiple-Choice-question",
+        "url": "https://help.typeform.com/hc/en-us/articles/360052409312-Multiple-Choice-question"
+       }
+      ]
+     ],
+     "right": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "title": "3. The ads it is running",
+   "blocks": [
+    {
+     "kind": "text",
+     "text": "Google: the first page of ads leading to this site holds 40, 9 of them from advertisers with its name: TYPEFORM SL (9). By format: 5 text, 4 video."
+    },
+    {
+     "kind": "text",
+     "text": "The other 31 are from DHL EXPRESS BRAZIL LTDA (10) and 18 others: its own company under another name, or customers and partners sending people there."
+    },
+    {
+     "kind": "table",
+     "title": "Google ads still running, the longest first (one kept on is usually one that pays)",
+     "head": [
+      "Ad",
+      "Format",
+      "Advertiser",
+      "First seen",
+      "Last seen",
+      "Days"
+     ],
+     "rows": [
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR16494415098165592065"
+       },
+       "text",
+       "TYPEFORM SL",
+       "2024-06-04",
+       "2026-12-26",
+       934
+      ],
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR13347219555085189121"
+       },
+       "text",
+       "TYPEFORM SL",
+       "2024-06-17",
+       "2026-12-26",
+       921
+      ],
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR13384864513937899521"
+       },
+       "text",
+       "TYPEFORM SL",
+       "2025-09-05",
+       "2026-12-26",
+       477
+      ],
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR08149739047326056449"
+       },
+       "text",
+       "TYPEFORM SL",
+       "2025-11-11",
+       "2026-12-26",
+       409
+      ],
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR14055322472350220289"
+       },
+       "video",
+       "TYPEFORM SL",
+       "2026-06-16",
+       "2026-12-26",
+       192
+      ],
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR16245590557328408577"
+       },
+       "video",
+       "TYPEFORM SL",
+       "2026-09-17",
+       "2026-12-26",
+       100
+      ],
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR05634555681383120897"
+       },
+       "text",
+       "TYPEFORM SL",
+       "2026-10-04",
+       "2026-12-26",
+       83
+      ],
+      [
+       {
+        "text": "open",
+        "url": "https://adstransparency.google.com/advertiser/AR02806292048787800065/creative/CR03758393707406032897"
+       },
+       "video",
+       "TYPEFORM SL",
+       "2026-12-04",
+       "2026-12-26",
+       21
+      ]
+     ],
+     "right": [
+      5
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Meta (Facebook, Instagram): 30 ads found by its name, 6 of them its own."
+    },
+    {
+     "kind": "table",
+     "title": "Its Meta ads, by text",
+     "head": [
+      "Text",
+      "Ads",
+      "Format",
+      "Leads to",
+      "Running since",
+      "Ad"
+     ],
+     "rows": [
+      [
+       "When a lead is ready, don't send them to another app. Convert on the spot in Typeform.",
+       3,
+       "image",
+       "typeform.com",
+       "2026-10-15",
+       {
+        "text": "open",
+        "url": "https://www.facebook.com/ads/library?id=2381760852627794"
+       }
+      ],
+      [
+       "Find participants, run interviews, and analyze results faster with Research Flow.",
+       2,
+       "video",
+       "typeform.com",
+       "2026-11-02",
+       {
+        "text": "open",
+        "url": "https://www.facebook.com/ads/library?id=3044138639262946"
+       }
+      ],
+      [
+       "Your gut called, it needs backup. Get answers in hours, not weeks with Research Flow.",
+       1,
+       "video",
+       "typeform.com",
+       "2026-11-02",
+       {
+        "text": "open",
+        "url": "https://www.facebook.com/ads/library?id=2625432704604628"
+       }
+      ]
+     ],
+     "right": [
+      1
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Other Meta pages whose ads lead to it, usually customers: كابتن بَلي - Baly Captain (6), Wesley Financial Group LLC (4), Unbottled (3) and 8 others."
+    }
+   ]
+  },
+  {
+   "title": "4. What people say about it",
+   "blocks": [
+    {
+     "kind": "quotes",
+     "title": "Reddit",
+     "note": "Searched “Typeform review” and “Typeform alternative”, the last year.",
+     "rows": [
+      {
+       "title": "Is Typeform getting too expensive, or am I missing something?",
+       "text": "**Small businesses are overpaying for software tools** I’ve been building MyKayd, a small startup in Belgium, and it’s forced me to look closely at what small businesses are actually paying for the tools they use It…",
+       "url": "https://www.reddit.com/r/smallbusiness/comments/1wtkt66/is_typeform_getting_too_expensive_or_am_i_missing/",
+       "date": "2026-09-29",
+       "marks": "10 comments"
+      },
+      {
+       "title": "typeform is getting way too expensive for simple lead gen. better alternatives?",
+       "text": "i love the \"one question at a time\" ui of typeform, but $50+ a month just to collect 100 responses is starting to feel like a total ripoff. their free tier is basically a demo at this point, and every time i want to add…",
+       "url": "https://www.reddit.com/r/ChoosingVendors/comments/1va00cq/typeform_is_getting_way_too_expensive_for_simple/",
+       "date": "2026-07-29",
+       "marks": "26 comments"
+      },
+      {
+       "title": "Is Typeform actually worth the price? Looking for honest comparisons & alternatives.",
+       "text": "I’m in the middle of evaluating form builders for our marketing needs, and I keep circling back to Typeform, I’ve used it before, and I like the look and feel of it, but honestly… the pricing has me scratching my head.…",
+       "url": "https://www.reddit.com/r/CaptureIQ/comments/1qymtgr/is_typeform_actually_worth_the_price_looking_for/",
+       "date": "2026-02-07",
+       "marks": "14 comments"
+      },
+      {
+       "title": "Should I build a Typeform/Tally alternative?",
+       "text": "I'm exploring new business opportunities. I hear some complaints about Typeform and Tally. Do you guys think there's some room for a new competitor in this field?",
+       "url": "https://www.reddit.com/r/SaaS/comments/1thffzy/should_i_build_a_typeformtally_alternative/",
+       "date": "2026-05-19",
+       "marks": "8 comments"
+      },
+      {
+       "title": "i got sick of paying $89/month for typeform so i built my own thing",
+       "text": "so i was using typeform for a side project last year and the pricing just kept climbing. every time i needed a new feature, it was another $10 or $20 on top of the base plan. at one point i did the math and realized i…",
+       "url": "https://www.reddit.com/r/smallbusiness/comments/1r2pb52/i_got_sick_of_paying_89month_for_typeform_so_i/",
+       "date": "2026-02-12",
+       "marks": "7 comments"
+      },
+      {
+       "title": "I built a Typeform alternative. Here's what I underestimated.",
+       "text": "Started this 18 months ago thinking the form market was just Typeform. Build something prettier, charge less, win. Three things I was wrong about. 1. People don't switch forms because of price. They switch because their…",
+       "url": "https://www.reddit.com/r/SaaS/comments/1t2xpnk/i_built_a_typeform_alternative_heres_what_i/",
+       "date": "2026-05-03",
+       "marks": "6 comments"
+      },
+      {
+       "title": "Our free Typeform alternative has crossed 100,000 signups",
+       "text": "I'm the co-founder of a free Typeform alternative called Youform We just crossed over 100,000 total signups Yes, the vast majority of those are free plan users, however a small percentage of them convert to our paid…",
+       "url": "https://www.reddit.com/r/SaaS/comments/1ulmi4u/our_free_typeform_alternative_has_crossed_100000/",
+       "date": "2026-07-02",
+       "marks": "5 comments"
+      },
+      {
+       "title": "I'm a solo dev who sucks at marketing. I spent 6 months building an AI tool to replace the $79/mo Typeform + 6-hour Canva workflow for…",
+       "text": "Hey [r/SaaS](/r/SaaS/), I'm a developer first, marketer maybe fifth. Six months ago, I was talking to an SEO agency owner who casually mentioned she pays $79/mo for Typeform just to hide their logo. But the real cost…",
+       "url": "https://www.reddit.com/r/SaaS/comments/1rjoto7/im_a_solo_dev_who_sucks_at_marketing_i_spent_6/",
+       "date": "2026-03-03",
+       "marks": "30 comments"
+      },
+      {
+       "title": "Would you switch from Typeform / Jotform / Fillout for a $4/month all-in-one form builder?",
+       "text": "Hey folks, I’m building a form builder similar to **Typeform, Jotform, and Fillout**, but with one big difference: * One tool with **all features combined** * **Free plan** (usable, not crippled) * **$4/month paid…",
+       "url": "https://www.reddit.com/r/SaaS/comments/1qr79op/would_you_switch_from_typeform_jotform_fillout/",
+       "date": "2026-01-30",
+       "marks": "2 comments"
+      },
+      {
+       "title": "Looking for Typeform alternatives for customer feedback surveys",
+       "text": "I've been using typeform for customer feedback, but the cost has started adding up as we've been sending more surveys each month. The interface is great, but I'm wondering if there are any alternatives that are easier…",
+       "url": "https://www.reddit.com/r/SaaS/comments/1vgm2bj/looking_for_typeform_alternatives_for_customer/",
+       "date": "2026-08-05",
+       "marks": "91 comments"
+      },
+      {
+       "title": "Typeform charges €840 a year for a quiz. I built a free alternative. 17 users in 18 days.",
+       "text": "I needed lead qualification before discovery calls. Looked at Typeform, €840 a year. ScoreApp, $1,164 a year. Both just for a quiz. So I built FluoTest instead. Never paid for either of them, the pricing made the…",
+       "url": "https://www.reddit.com/r/SaaS/comments/1rmhuz0/typeform_charges_840_a_year_for_a_quiz_i_built_a/",
+       "date": "2026-03-06",
+       "marks": "6 comments"
+      },
+      {
+       "title": "I built a free form builder with no response limits because Typeform charges too much for basic features",
+       "text": "Typeform's free plan gives you 10 responses. Then it's $25/month just to get 100. That always felt crazy to me. So I built Polyform. The free plan has no response limits. You get multiple question types, conditional…",
+       "url": "https://www.reddit.com/r/SideProject/comments/1rtds0r/i_built_a_free_form_builder_with_no_response/",
+       "date": "2026-03-14",
+       "marks": "12 comments"
+      }
+     ]
+    },
+    {
+     "kind": "bars",
+     "title": "Trustpilot: the latest 20 reviews by stars",
+     "rows": [
+      [
+       "5★",
+       11,
+       "11"
+      ],
+      [
+       "4★",
+       4,
+       "4"
+      ],
+      [
+       "3★",
+       1,
+       "1"
+      ],
+      [
+       "2★",
+       0,
+       "0"
+      ],
+      [
+       "1★",
+       4,
+       "4"
+      ]
+     ]
+    },
+    {
+     "kind": "quotes",
+     "title": "Trustpilot: one and two stars",
+     "note": "Among those latest reviews only.",
+     "rows": [
+      {
+       "title": "Unethical- possibly illegal",
+       "text": "I signed up to the service at a certain rate but never used it. A year later, the service was renewed at double the price without me signing up for autorenewal services. I tried countless times to submit a request/log…",
+       "url": "https://www.trustpilot.com/reviews/6b27bef2b4a7132eade22078",
+       "date": "2026-12-20",
+       "marks": "1★"
+      },
+      {
+       "title": "Je regrette de ne pas avoir lu les…",
+       "text": "Je regrette de ne pas avoir lu les commentaires avant d'avoir créé un questionnaire et de l'avoir envoyé à mes amis... et de ne pas pouvoir recevoir les réponses car c'est limité à 10 ! Sinon il faut payer 42€ pour un…",
+       "url": "https://www.trustpilot.com/reviews/6b06bd424ac89a38bea86f04",
+       "date": "2026-11-25",
+       "marks": "1★"
+      },
+      {
+       "title": "I used Typeform for a QR Code for a…",
+       "text": "I used Typeform for a QR Code for a work event I hosted. I extended my RSVP with what was advertised as a one time purchase. There was nothing mentioned that an automatic monthly charge would occur. The event was long…",
+       "url": "https://www.trustpilot.com/reviews/6b023278d44030e9d88cbdf8",
+       "date": "2026-11-22",
+       "marks": "1★"
+      },
+      {
+       "title": "Terrible Customer Service and Unfair…",
+       "text": "Terrible Customer Service and Unfair Auto-Renewal Policy I originally signed up for Typeform’s annual subscription without realizing that it would automatically renew each year. I haven’t used their service in over two…",
+       "url": "https://www.trustpilot.com/reviews/6b0095fdd7cea535addc0d68",
+       "date": "2026-11-20",
+       "marks": "1★"
+      }
+     ]
+    },
+    {
+     "kind": "quotes",
+     "title": "YouTube",
+     "note": "Searched “Typeform review”, the last year.",
+     "rows": [
+      {
+       "title": "FormAssembly vs Typeform: Which Form Builder Fits Your Business?",
+       "text": "",
+       "url": "https://www.youtube.com/watch?v=8bTem1-XAhM",
+       "date": "",
+       "marks": "3,269 views"
+      },
+      {
+       "title": "Tiny Command Review: Replace Typeform, Zapier, & Airtable",
+       "text": "",
+       "url": "https://www.youtube.com/watch?v=Wp1OnDIbH2c",
+       "date": "",
+       "marks": "945 views"
+      },
+      {
+       "title": "Stop Paying for Typeform! Wittyform AI Form Builder Review (EarlyBird Ltd)",
+       "text": "",
+       "url": "https://www.youtube.com/watch?v=BMpmMCvScnU",
+       "date": "",
+       "marks": "291 views"
+      },
+      {
+       "title": "Is Typeform Worth It: Honest Review You Need!",
+       "text": "",
+       "url": "https://www.youtube.com/watch?v=YKRKLsKtAGo",
+       "date": "",
+       "marks": "231 views"
+      },
+      {
+       "title": "Typeform REVIEW In 2026: Worth It!",
+       "text": "",
+       "url": "https://www.youtube.com/watch?v=dAVDlDW5zmM",
+       "date": "",
+       "marks": "98 views"
+      },
+      {
+       "title": "Typeform 2026 Review: Features, Pricing & Alternatives",
+       "text": "",
+       "url": "https://www.youtube.com/watch?v=AmyxFul8OYA",
+       "date": "",
+       "marks": "88 views"
+      }
+     ]
+    },
+    {
+     "kind": "quotes",
+     "title": "X: compared with others",
+     "note": "Searched “Typeform” with “vs”; its own account left out.",
+     "rows": [
+      {
+       "title": "",
+       "text": "FoxForm vs Typeform: Qual Tem o Melhor Custo-Benefício em 2027? https://youtu.be/YbsdbyVne7w?si=3WzVYYotrheohpUU via @YouTube",
+       "url": "https://x.com/Kildary_Oliver/status/2134084011668443212",
+       "date": "2026-12-19",
+       "marks": "0 likes · 3 views"
+      },
+      {
+       "title": "",
+       "text": "I just discovered that someone did a detailed \"Youform vs Typeform\" breakdown video If you've been paying too much for Typeform, check out this video: https://t.co/tNr4PXxYMG",
+       "url": "https://x.com/mynameis_davis/status/1958539465451786663",
+       "date": "2025-08-21",
+       "marks": "5 likes · 1,214 views"
+      },
+      {
+       "title": "",
+       "text": "🌍🌍🌍 Day4 Menso Test: Brandiff 🚀🚀🚀 I tested Brandiff with Tomek, a Polish founder comparing Tally vs Typeform. The report landed. The trust gaps were sharper: - language consistency - export feedback - workspace state…",
+       "url": "https://x.com/MENSO_Liu/status/2050789524016636097",
+       "date": "2026-05-03",
+       "marks": "4 likes · 584 views"
+      },
+      {
+       "title": "",
+       "text": "free vs paid: 12 swaps for founders real prices: cheapest paid plan, 1 seat, billed yearly. scores out of 100 are our rating. every swap says what you actually lose. which swap would you never make? 1. forms: typeform…",
+       "url": "https://x.com/v_sheikin/status/2118015667064472014",
+       "date": "2026-11-04",
+       "marks": "3 likes · 391 views"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "5. Whether AI assistants recommend it",
+   "blocks": [
+    {
+     "kind": "table",
+     "title": "Asked once each",
+     "head": [
+      "Question",
+      "Assistant",
+      "Typeform",
+      "Names in the answer, first to last",
+      "Sites it lists as sources"
+     ],
+     "rows": [
+      [
+       "best form builder for customer surveys",
+       "ChatGPT",
+       "named, and its site is a source",
+       "Typeform, SurveyMonkey, Jotform, Tally, Google Forms",
+       "typeform.com, surveymonkey.com, jotform.com, tally.so, forms.google.com"
+      ],
+      [
+       "best form builder for customer surveys",
+       "Google AI Overview",
+       "named, and its site is a source",
+       "Typeform, SurveyMonkey, Tally, Google Forms, Fillout, Jotform",
+       "zapier.com, tally.so, typeform.com, learn.g2.com, youtube.com, highcharts.com"
+      ],
+      [
+       "how to make an online quiz that brings in leads",
+       "ChatGPT",
+       "named, and its site is a source",
+       "Typeform, Jotform",
+       "tryinteract.com, typeform.com, outgrow.co, jotform.com, help.tryinteract.com"
+      ],
+      [
+       "how to make an online quiz that brings in leads",
+       "Google AI Overview",
+       "named",
+       "Typeform",
+       ""
+      ]
+     ],
+     "right": []
+    },
+    {
+     "kind": "text",
+     "text": "One answer is one draw: asked again, an assistant names and cites others. Ask more questions before drawing a conclusion."
+    },
+    {
+     "kind": "answer",
+     "title": "ChatGPT: best form builder for customer surveys",
+     "text": "For customer surveys, I would recommend **Typeform, SurveyMonkey, or Jotform**, depending on whether you prioritize customer experience, survey analytics, or customization.\n\nHere are my top picks for 2026:\n\n## Best customer survey builders\n\n**1. Typeform** (Best overall experience)\nBeautiful, conversational surveys that display one question at a time.\n\n- Great customer experience\n- Conditional questions and branching\n- Excellent branding and customization\n- Good for customer satisfaction surveys\n\nBest for: Customer-facing surveys where completion rates matter.\n\n[Explore Typeform](https://www.typeform.com/)\n\n---\n\n**2. SurveyMonkey** (Best for survey analytics)\nA dedicated customer feedback and survey platform.\n\n- NPS and customer satisfaction surveys\n- Survey templates\n- Reporting and analytics\n- Response segmentation\n\nBest for: Businesses that want to measure customer satisfaction and identify trends.\n\n[Explore SurveyMonkey](https://www.surveymonkey.com/)\n\n---\n\n**3. Jotform**\nPowerful drag-and-drop form builder with extensive customization.\n\n- Lots of survey templates\n- Conditional logic\n- Integrations and automation\n- Forms, surveys, and workflows\n\nBest for: Businesses needing flexible surveys and data collection.\n\n[Explore Jotform](https://www.jotform.com/)\n\n---\n\n**4. Tally**\nSimple, modern form builder with a generous free plan.\n\n- Easy to create surveys\n- Clean, minimalist design\n- Conditional logic\n- Integrations\n\nBest for: Small businesses looking for an affordable solution.\n\n[Explore Tally](https://tally.so/)\n\n---\n\n**5. Google Forms**\nSimple and free.\n\n- Quick survey creation\n- Automatic charts\n- Google Sheets integration\n- Easy sharing\n\nBest for: Basic customer feedback without a software budget.\n\n[Explore Google Forms](https://forms.google.com/)\n\n## My recommendation\n\nFor a business collecting customer feedback, I'd narrow it down to:\n\n| Your priority | My pick |\n|--------|--------|\n| Professional-looking surveys | Typeform |\n| NPS and customer satisfaction | SurveyMonkey |\n| Custom forms and workflows | Jotform |\n| Free and easy to use | Tally |\n\n## A few questions to narrow it down\n\nI'd like to identify the best platform for your actual use case.\n\n**1. What type of customer surveys will you create?**\n\n- [x] Customer satisfaction and feedback\n- [ ] NPS (Net Promoter Score)\n- [ ] Post-purchase surveys\n- [ ] Product/service evaluations\n- [ ] Market research\n- [ ] Lead generation and customer intake\n\n---\n\n**2. Approximately how many responses per month?**\n\n- [ ] Under 100\n- [x] 100–1,000\n- [ ] 1,000–5,000\n- [ ] 5,000+\n\n---\n\n**3. What's your monthly budget?**\n\n- [ ] Free\n- [ ] Under $20/month\n- [x] $20–$50/month\n- [ ] $50–$150/month\n- [ ] $150+/month\n\n---\n\n**4. Which features are important?**\n\nSelect all that apply.\n\n**Find my best survey platform**",
+     "sources": [
+      {
+       "text": "Explore Typeform",
+       "url": "https://www.typeform.com/"
+      },
+      {
+       "text": "Explore SurveyMonkey",
+       "url": "https://www.surveymonkey.com/"
+      },
+      {
+       "text": "Explore Jotform",
+       "url": "https://www.jotform.com/"
+      },
+      {
+       "text": "Explore Tally",
+       "url": "https://tally.so/"
+      },
+      {
+       "text": "Explore Google Forms",
+       "url": "https://forms.google.com/"
+      }
+     ]
+    },
+    {
+     "kind": "answer",
+     "title": "Google AI Overview: best form builder for customer surveys",
+     "text": "For most customer surveys, **Typeform** is the best overall pick if completion rates and brand polish matter most, while **SurveyMonkey** is stronger for structured business research and **Tally** is the easiest free option—you can compare trade-offs across the Zapier Best Online Form Builder Guide.\n\n## Top Picks by Survey Style\n\n- **Conversational & high-response surveys:** Explore Typeform AI Form Builder for one-question-at-a-time flows, adaptive follow-ups, and sentiment/drop-off analytics (free tier is very tight; paid plans vary by tier and billing cycle).\n\n- **Traditional research & reporting:** Compare G2's SurveyMonkey vs. Google Forms Breakdown if you need question banks, stronger logic, and audience research—though expect steeper pricing than lightweight form tools.\n\n- **Unlimited free forms & Notion/Sheets workflows:** Try Tally's No-Code Form Builder for a doc-style editor, conditional logic, and fair-usage free submissions without cookie tracking.\n\n- **AI drafting & versatile field types:** Fillout stands out for 50+ field types and prompt/PDF/URL generation, with a free tier and paid plans starting around $19/month depending on source.\n\n- **Huge template library & databases:** Jotform fits teams that want thousands of templates and database-style submission management, with paid tiers starting higher than basic builders.\n\n- **Quick, zero-cost check-ins:** Google Forms works well for fast internal or lightweight customer pulses when branding and advanced branching are secondary.\n\n- **Complex enterprise research:** In a Reddit r/marketing thread, a single user pointed to Qualtrics for dynamic surveys where questions shift heavily based on prior answers.\n\n## Quick Choice Rule\n\n- **Optimize for replies:** Pick a conversational builder (Typeform) and keep open-ended prompts optional.\n\n- **Optimize for cost:** Start on Tally or Google Forms before paying for response caps.\n\n- **Optimize for routing:** Match the tool to where responses live (CRM, Sheets, Notion, or warehouse) first.",
+     "sources": [
+      {
+       "text": "zapier.com",
+       "url": "https://zapier.com/blog/best-online-form-builder-software"
+      },
+      {
+       "text": "tally.so",
+       "url": "https://tally.so"
+      },
+      {
+       "text": "typeform.com",
+       "url": "https://www.typeform.com"
+      },
+      {
+       "text": "learn.g2.com",
+       "url": "https://learn.g2.com"
+      },
+      {
+       "text": "youtube.com",
+       "url": "https://www.youtube.com/watch?v=qDgQGZ-GB74"
+      },
+      {
+       "text": "highcharts.com",
+       "url": "https://www.highcharts.com"
+      },
+      {
+       "text": "websiteplanet.com",
+       "url": "https://www.websiteplanet.com"
+      },
+      {
+       "text": "reddit.com",
+       "url": "https://www.reddit.com/r/nocode/comments/10l3gcr/what_is_your_favourite_nocode_form_builder"
+      },
+      {
+       "text": "support.google.com",
+       "url": "https://support.google.com/legal/answer/3110420"
+      }
+     ]
+    },
+    {
+     "kind": "answer",
+     "title": "ChatGPT: how to make an online quiz that brings in leads",
+     "text": "An online quiz that generates leads is a great marketing tool because it gives potential customers something valuable in exchange for their contact information.\n\nThe strategy is to create a quiz that makes people curious about themselves, their needs, or a problem they want to solve, then capture their email address before revealing their personalized results.\n\nHere's how to build one.\n\n# How to create a lead-generating online quiz\n\n## 1. Choose a quiz topic that attracts your ideal customer\n\nYour quiz should solve a problem or answer a question your potential customers already have.\n\nExamples:\n\n| Business type | Quiz idea |\n|--------|--------|\n| Real estate | What Type of Home Is Right for You? |\n| Beauty | What's Your Ideal Skincare Routine? |\n| Marketing | How Strong Is Your Business's Marketing? |\n| Fitness | What's Your Ideal Fitness Plan? |\n| Interior design | What's Your Home Design Style? |\n| Coaching | What's Holding You Back From Reaching Your Goals? |\n| Financial services | How Prepared Are You for Retirement? |\n\n**The secret:** Don't make the quiz about your business. Make it about the customer.\n\n## 2. Create 5–10 engaging questions\n\nKeep questions short, fun, and easy to answer.\n\nFor example, a home design quiz might ask:\n\n- What feeling do you want your home to create?\n- Which room would you most like to transform?\n- What's your preferred color palette?\n- How would you describe your decorating style?\n- What's your approximate renovation budget?\n\nAim for 2–4 answer choices per question.\n\n## 3. Capture the lead before showing the results\n\nThis is the most important part of the process.\n\n## Example lead capture experience\n\n(Step 1)\n\n**Discover your personal style**\n\nAnswer 7 quick questions to find your ideal home design style.\n\nQUESTION 1 OF 7\n\n**Which room would you love to transform?**\n\n- Living room\n- Kitchen\n- Bedroom\n- Entire home\n\n(Step 2)\n\n**Get your personalized results**\n\nEnter your details to see your results and receive your personalized recommendations.\n\nFirst name\n\nYour first name\n\nEmail address\n\nyou@example.com\n\n(Get my results)\n\nInclude clear consent language for marketing emails.\n\n(Step 3)\n\n**Reveal the results**\n\nYour personalized result, recommendations, and a relevant next step or offer.\n\nYou can also ask for a phone number if it is genuinely needed, but I recommend starting with just a name and email to reduce friction.\n\n## 4. Use a quiz-building platform\n\nHere are some good options:\n\n**Interact**\n\nExcellent for marketing quizzes, lead capture, and personalized results.\n\n[Visit Interact](https://www.tryinteract.com/)\n\n---\n\n**Typeform**\n\nGreat for beautiful, conversational quizzes and surveys.\n\n[Visit Typeform](https://www.typeform.com/)\n\n---\n\n**Outgrow**\n\nDesigned for interactive content, assessments, calculators, and lead generation.\n\n[Visit Outgrow](https://outgrow.co/)\n\n---\n\n**Jotform**\n\nUseful for building quizzes and forms with lead collection.\n\n[Visit Jotform](https://www.jotform.com/)\n\n## 5. Set up automated follow-up emails\n\nDon't just collect email addresses. Use the quiz answers to create targeted follow-up campaigns.\n\nFor example:\n\n| Quiz result | Automated follow-up |\n|--------|--------|\n| Beginner | Send a beginner's guide |\n| Intermediate | Send tips and resources |\n| Ready to buy | Send an offer or consultation link |\n\nA simple five-email sequence could be:\n\n1. Immediately: Deliver their quiz results.\n2. Day 2: Share helpful advice related to their results.\n3. Day 4: Explain a common problem they might be experiencing.\n4. Day 6: Share a customer success story.\n5. Day 8: Invite them to book a call, request a quote, or purchase.\n\nInteract supports email marketing integrations and result-based segmentation. [www.tryinteract.com](https://www.tryinteract.com/features/)[www.tryinteract.com](https://www.tryinteract.com/integrations/)[help.tryinteract.com](https://help.tryinteract.com/en/articles/4144234-how-to-send-quiz-data-to-your-email-marketing-platform)\n\n## 6. Promote your quiz to generate leads\n\nOnce published, share it everywhere:\n\n- Facebook posts and groups.\n- Instagram Stories and bio links.\n- TikTok videos.\n- Your website homepage.\n- Email newsletters.\n- Facebook and Instagram advertising.\n- QR codes on printed marketing materials.\n\nUse a headline that creates curiosity.\n\nFor example:\n\n**\"Take this 2-minute quiz to discover which solution is right for you!\"**\n\n## 7. Measure your results\n\nTrack these five numbers:\n\n- How many people visit the quiz?\n- How many start it?\n- How many complete it?\n- How many provide their email?\n- How many eventually become customers?\n\nThis helps you improve the quiz and identify which leads are most valuable.\n\n---\n\n# Let's build your lead-generating quiz\n\nI can help you create the actual quiz, including the questions, answer choices, scoring, results pages, lead capture wording, and follow-up email sequence.\n\n**First, what type of business are you trying to generate leads for?**\n\nFor example, real estate, coaching, consulting, home services, beauty, financial services, or something else.\n\nOnce I know your business, I can create a complete quiz concept that you can put into an online quiz builder.",
+     "sources": [
+      {
+       "text": "Visit Interact",
+       "url": "https://www.tryinteract.com/"
+      },
+      {
+       "text": "Visit Typeform",
+       "url": "https://www.typeform.com/"
+      },
+      {
+       "text": "Visit Outgrow",
+       "url": "https://outgrow.co/"
+      },
+      {
+       "text": "Visit Jotform",
+       "url": "https://www.jotform.com/"
+      },
+      {
+       "text": "Features",
+       "url": "https://www.tryinteract.com/features/"
+      },
+      {
+       "text": "Integrations",
+       "url": "https://www.tryinteract.com/integrations/"
+      },
+      {
+       "text": "How To Send Quiz Data To Your Email Marketing Platform",
+       "url": "https://help.tryinteract.com/en/articles/4144234-how-to-send-quiz-data-to-your-email-marketing-platform"
+      }
+     ]
+    },
+    {
+     "kind": "answer",
+     "title": "Google AI Overview: how to make an online quiz that brings in leads",
+     "text": "To build a lead-generating quiz, I would start with a **diagnose-and-prescribe framework**, which solves a specific problem for your audience rather than just testing trivia. A successful lead-gen quiz uses a compelling title, 5 to 8 fast questions, a strategic email capture gate right before the results, and tailored outcome pages that pitch your product or service.\n\nHere is the step-by-step process to create, launch, and optimize a quiz that converts visitors into leads.\n\n## 1. Choose a High-Converting Quiz Format\n\nAvoid general trivia, which attracts unqualified traffic. Instead, use a format that identifies a user's pain point and positions your business as the solution:\n\n- **The Assessment / Diagnostic Quiz:** Evaluates the user's current status and gives them a score or level (e.g., \"Is Your Website SEO-Ready? Take the 2-Minute Audit\").\n\n- **The Recommendation / Product Finder Quiz:** Matches the user to a specific product, service, or plan based on their preferences (e.g., \"Which Skincare Routine Matches Your Skin Type?\").\n\n- **The Persona / Type Quiz:** Categorizes the user into a relatable archetype and gives tailored advice (e.g., \"What’s Your Leadership Style?\").\n\n## 2. Design Your Quiz Funnel Backward\n\nBefore writing a single question, map out the end goal:\n\n- **Define the Outcome Buckets:** Create 3 to 5 distinct results. Each result should directly correlate to a specific product, service tier, or lead magnet you offer.\n\n- **Craft the Hook (Title & Cover):** Focus on curiosity, self-discovery, or solving an urgent problem. Formulas like \"What's Your [Topic] Type?\" or \"How Much Do You Actually Know About [Solving X Problem]?\" perform best.\n\n- **Write 5 to 8 Quick Questions:** Keep the quiz under 2 minutes to complete. Use simple language, visual answer cards where possible, and include one or two \"segmentation\" questions (e.g., asking about their budget, company size, or biggest struggle) so you can tag them properly in your email system.\n\n## 3. Build the Lead Capture Gate\n\nWhere and how you ask for an email address determines your conversion rate:\n\n- **Placement:** Place the opt-in form **after the final question and immediately before the results page**. Because the user has already invested time answering questions, they are motivated to enter their email to see their outcome.\n\n- **Keep Fields Minimal:** Ask only for a **First Name** and **Email Address**. Every extra field (like phone number or company name) drops completion rates.\n\n- **Offer an Incentive:** Tell them why they should enter their email (e.g., \"Enter your email to unlock your custom roadmap and a 15% discount code\").\n\n- **Make It Skippable (Optional):** Adding a small \"Skip to results\" link lowers total lead volume slightly, but dramatically increases the quality and engagement of the leads who do opt in.\n\n## 4. Choose the Right Quiz Builder\n\nPick a tool that integrates directly with your Customer Relationship Management (CRM) or email marketing software so you can pass quiz answers as custom tags:\n\n| Tool | Best For | Key Strengths | Starting Price |\n| --- | --- | --- | --- |\n| **ScoreApp** | B2B, coaches, and consultants | Built specifically for scorecard/assessment marketing and deep analytics | Free tier; paid from ~$39/mo |\n| **Interact** | Content creators and small businesses | Great templates, branching logic, and easy email platform integrations | ~$39/mo |\n| **Typeform** | Design-focused brands | Sleek, one-question-at-a-time interface and strong conditional logic | Free tier; paid from ~$29/mo |\n| **Octane AI** | E-commerce (especially Shopify) | Built-in product recommendations, add-to-cart buttons, and SMS capture | ~$50/mo |\n\n## 5. Automate Your Follow-Up Sequence\n\nA lead-gen quiz only works if you follow up based on how the person answered:\n\n- **Deliver Value on the Results Page:** Validate their result, explain what it means, and give 2 to 3 actionable tips before presenting a clear Call to Action (CTA) to buy or book a call.\n\n- **Trigger Segmented Emails:** Connect your quiz to your email platform (like Klaviyo, Mailchimp, or HubSpot) and trigger a 3-to-5-part automated email sequence tailored to their specific quiz outcome rather than sending a generic newsletter.\n\n## Your Next Step\n\nOpen a blank document and **write your 3 to 4 result buckets first**. Once you know the exact outcomes you want to sort people into, writing the 6 questions to get them there will take less than 20 minutes.",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "url": "https://dataxapi.com/?ref=report-competitor-teardown",
+  "text": "this report cost $0.14316"
+ }
+}

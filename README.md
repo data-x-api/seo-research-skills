@@ -1,0 +1,70 @@
+# How does a competitor get its customers? SEO and traffic research skills for AI agents
+
+**[中文说明](README.zh-CN.md)**
+
+Skills for Claude Code, Codex, Cursor and other agents, each with a plain Python script you can also run yourself:
+
+| Skill | You give | You get | Costs |
+|---|---|---|---|
+| [competitor-teardown](skills/competitor-teardown/SKILL.md) | one competitor's website | one page: where its visitors come from, the words and pages that bring them, the ads it runs, what people praise and complain about, whether AI assistants recommend it | about $0.15; `--quick` $0.03 |
+| [bulk-website-traffic](skills/bulk-website-traffic/SKILL.md) | 1 to 100 websites | one row a site: visits, three-month trend, countries, channels, the share AI sends, and on request domain rating (DR) and US search traffic | $0.002 a site |
+
+Every figure and quote links to where it was read. Nothing to install beyond Python 3.9. The data comes from [DataXAPI](https://dataxapi.com/?ref=gh-seo-research-skills), paid per call; failed calls are not charged.
+
+```bash
+npx skills add data-x-api/seo-research-skills
+```
+
+[Get a key](https://dataxapi.com/signin/?button=gh-seo-research-skills): no card. The free trial covers three quick teardowns, or the traffic of 50 websites.
+
+## Then ask your agent
+
+> Tear down typeform.com. How does it get customers, and what do they complain about?
+
+> Here are 80 websites from my lead list. Add monthly traffic and top country to each row, and keep the order.
+
+It tells you the most it can cost, waits for your yes, and stays under that.
+
+## What comes out
+
+A teardown of Typeform, run on 2026-12-26: 16 calls, $0.14316, 50 seconds. [Read it](examples/competitor-teardown/teardown-typeform.com/report.md), or download [the page](examples/competitor-teardown/teardown-typeform.com/report.html). The script gathers the five sections; the findings on top were written by an AI agent from them.
+
+![The top of the Typeform report: findings, then traffic](examples/img/typeform-report.png)
+
+Twenty AI photo editors in one table, the same day: $0.35 with every extra, $0.04 for traffic alone. The first five of [the twenty](examples/bulk-website-traffic/ai-photo-sites/sites.md):
+
+| Site | Visits a month | 3 months | Top countries | Search | Direct | From AI | DR | US organic |
+| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| photoroom.com | 17.4M | -7% | IN 13.4%, RU 8.0%, ID 6.8% | 42.0% | 42.3% | 1.4% | 80 | 479.2K |
+| pixelcut.ai | 9.0M | +2% | IN 19.0%, US 8.9%, ID 6.6% | 50.7% | 38.5% | 0.9% | 75 | 341.2K |
+| remove.bg | 47.3M | -13% | IN 16.6%, ID 10.1%, US 10.0% | 56.7% | 35.8% | 0.6% | 84 | 1.8M |
+| picsart.com | 15.4M | -3% | IN 22.6%, US 16.6%, PH 5.5% | 60.0% | 27.3% | 1.6% | 83 | 2.1M |
+| fotor.com | 5.5M | -9% | RU 19.1%, US 13.6%, IN 4.9% | 58.7% | 31.2% | 0.7% | 82 | 344.8K |
+
+## Without an agent
+
+```bash
+git clone https://github.com/data-x-api/seo-research-skills && cd seo-research-skills
+cp .env.example .env          # put your key in it
+
+# the most it can cost: free, no key needed
+python3 skills/competitor-teardown/scripts/teardown.py typeform.com --brand Typeform --plan \
+  --ask "best form builder for customer surveys" --versus "Google Forms,Jotform,Tally"
+
+# the same without --plan runs it; open teardown-typeform.com/report.html
+# add --quick for a first look at about $0.03: without its pages and long word list
+python3 skills/bulk-website-traffic/scripts/site_traffic.py --file sites.csv
+```
+
+On Windows, write `py` for `python3` and `copy` for `cp`. A stopped run goes on where it left off when you give the same command again, and nothing is paid for twice within a day.
+
+Does the brand sell in China? `--cn <its Chinese name>` adds a page of Xiaohongshu and one of Douyin for $0.04. See [the one of Notion](examples/competitor-teardown/teardown-notion.com/report.md), in Chinese.
+
+## What the figures are
+
+- **Visits, countries, channels:** an estimate for a whole site, logged-in users and customers' pages included. Small sites are estimated roughly. For your own site, your own analytics are right.
+- **US organic search:** an estimate of one part of that, by another method. Do not subtract one from the other.
+- **An empty cell** means not known, with the reason beside it. It is never written as 0.
+- **An AI answer** changes from one asking to the next. Each question is asked once.
+
+More: [website traffic API](https://dataxapi.com/apis/similarweb/?ref=gh-seo-research-skills) · [every endpoint and price](https://dataxapi.com/pricing/?ref=gh-seo-research-skills) · MIT licence
