@@ -70,7 +70,7 @@ Does the brand sell in China? `--cn <its Chinese name>` adds a page of Xiaohongs
 
 The first time, Google says it has not verified this app, because you pasted the script in yourself. Click Advanced, then Go to the project: you are giving your own copy access to this one sheet, and nobody else.
 
-The results go into the eleven columns to the right, on the same rows. It stops if something is already there. Rows that did not come back say why; select the same rows again and only those are asked for. If Apps Script opens with "Sorry, unable to open the file", several Google accounts are signed in: open the sheet in a private window with just one.
+The results go into the eleven columns to the right, on the same rows. It stops if something is already there. Rows that did not come back say why; select the same rows again and only those are asked for. If Apps Script opens with "Sorry, unable to open the file", several Google accounts are signed in: open the sheet in a private window, signed in to one account only.
 
 ## What the figures are
 
