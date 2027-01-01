@@ -18,6 +18,10 @@ npx skills add data-x-api/seo-research-skills
 
 [领 Key](https://dataxapi.com/zh/signin/?button=gh-seo-research-skills)，不用绑卡。试用额度够快查 3 个对手，或者查 50 个网站的流量，或者扒一次三个产品的差评。
 
+## 连查两天自然排名，先算整单
+
+[离线预算与两日报告样例](examples/serp-budget.md)把关键词、地区、设备组、页深和天数逐项相乘。Google 通用搜索固定默认设备，最多两页。AI 概览、域名关键词、外链、网站流量另选。查了多少次搜索和一个站来了多少人，分别记录。
+
 ## 装好以后这样说
 
 > 帮我拆一下 notion.com：它的客户从哪来，大家在抱怨什么？国内也查一下。
@@ -44,13 +48,17 @@ npx skills add data-x-api/seo-research-skills
 | juejin.cn | 336 万 | -11% | CN 86.8%、HK 4.5%、US 3.7% | 43.3% | 43.6% | 0.3% |
 | v2ex.com | 729 万 | +28% | CN 69.8%、US 13.7%、HK 9.5% | 15.6% | 77.0% | 0.5% |
 
-三家户外电源的用户在说哪里不好：读了 133 条评价和帖子，归成 8 类，取数 $0.0831。[直接看](examples/pain-point-finder/power-stations/report.md)，[每条的出处](examples/pain-point-finder/power-stations/evidence.csv)。前三类：
+2026-12-26 读了三家户外电源的 133 条英文评价和帖子，取数花了 $0.0831。59 条归入 8 类，9 条跨两类，共 68 次归类。里面有 1 条自荐，单列，不计入下表的抱怨条数。[完整报告](examples/pain-point-finder/power-stations/report.md)和[归类明细与出处](examples/pain-point-finder/power-stations/evidence.csv)里，提到最多的是这三类。
 
 | 痛点 | 几条说到（共读 133 条） | 哪些产品（占它读到的） | 抱怨有多扎实 |
 | --- | ---: | --- | --- |
-| 坏了以后保修走不通，来回折腾很久 | 20 | Jackery 5/46，EcoFlow 7/47，Bluetti 8/40 | 反复出现 |
-| 付了款才知道要等一两个月，交期还一推再推 | 18 | Jackery 8/46，EcoFlow 4/47，Bluetti 6/40 | 反复出现 |
-| 订单取消不掉，退款拖着 | 8 | Jackery 2/46，EcoFlow 4/47，Bluetti 2/40 | 反复出现 |
+| 机器出了故障，保修或换机遇阻 | 20 | Jackery 5/46，EcoFlow 7/47，Bluetti 8/40 | 反复出现 |
+| 下单后迟迟不发货，或交期一再推迟 | 18 | Jackery 8/46，EcoFlow 4/47，Bluetti 6/40 | 反复出现 |
+| 订单难取消，或货款迟迟拿不回来 | 8 | Jackery 2/46，EcoFlow 4/47，Bluetti 2/40 | 反复出现 |
+
+申请撤单的 [T19](https://www.trustpilot.com/reviews/6b0dfba1c465242ce00839a8) 向发卡机构提出了争议。另一位遇到电池故障的买家 [R10](https://www.reddit.com/r/Jackery/comments/1uhcxk4/jackery_is_crap/) 说发卡机构已把钱退给自己。后者来自保修组，没算进撤单和追款的 8 条。[美国搜索数据](examples/pain-point-finder/power-stations/demand.csv)里，`ecoflow return policy` 月均约 170 次，搜的是特定品牌的政策。两个关于取消订单的搜索词都没有估值，不能按零算。
+
+[分组文件](examples/pain-point-finder/power-stations/groups.json)里的编号只对应当天那批记录。重跑时先读新生成的 `pain-points/complaints.md`，按[说明](skills/pain-point-finder/SKILL.md)重新分组，再运行 `python3 skills/pain-point-finder/scripts/pain_points.py --lang zh --groups`。完整原文留在本地。另有[英文预约工具样例](examples/pain-point-finder/scheduling-tools/report.md)。
 
 读和归类是你的 AI 做的；脚本负责取数、逐字核对引文、数数。上面的钱只是取数的，不含 AI。差评取的是英文的。
 

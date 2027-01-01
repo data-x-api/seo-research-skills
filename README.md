@@ -44,13 +44,17 @@ Twenty AI photo editors in one table, the same day: $0.35 with every extra, $0.0
 | picsart.com | 15.4M | -3% | IN 22.6%, US 16.6%, PH 5.5% | 60.0% | 27.3% | 1.6% | 83 | 2.1M |
 | fotor.com | 5.5M | -9% | RU 19.1%, US 13.6%, IN 4.9% | 58.7% | 31.2% | 0.7% | 82 | 344.8K |
 
-What goes wrong for users of three scheduling tools: 125 posts and reviews read, seven pains, $0.084 for the data. [Read it](examples/pain-point-finder/scheduling-tools/report.md); [every link counted](examples/pain-point-finder/scheduling-tools/evidence.csv). The first three:
+On 2026-12-26 we read 125 posts and reviews about three scheduling tools. The data cost $0.084. We grouped 40 of them under seven pains. Three fit two groups each, giving 43 placements. Three posts promoted the writers’ own tools. We listed those separately and left them out of the complaint counts. See the [report](examples/pain-point-finder/scheduling-tools/report.md) and [sources by group](examples/pain-point-finder/scheduling-tools/evidence.csv). These three pains came up most often.
 
 | Pain | Said in (of 125 read) | Products (of theirs read) | How solid |
 | --- | ---: | --- | --- |
-| Nobody to talk to when something breaks: a chatbot, or no answer | 13 | Calendly 8/55, Acuity Scheduling 5/51 | repeated |
+| Hard to get help when something breaks, even after reaching support | 13 | Calendly 8/55, Acuity Scheduling 5/51 | repeated |
 | The useful parts sit behind the paid plan, or cost too much for a one-person business | 8 | Calendly 4/55, Acuity Scheduling 4/51 | repeated |
-| Still charged after pausing, leaving or trying to cancel | 7 | Calendly 4/55, Acuity Scheduling 3/51 | repeated |
+| Hard to cancel a subscription or stop paying for an unused service | 7 | Calendly 4/55, Acuity Scheduling 3/51 | repeated |
+
+For the second pain, [US search estimates](examples/pain-point-finder/scheduling-tools/demand.csv) put `free appointment scheduling software` at 170 searches a month and `free calendly alternative` at 390. The second specifically asks for a replacement for Calendly. Neither tells you how many people would pay.
+
+The IDs in [groups.json](examples/pain-point-finder/scheduling-tools/groups.json) belong to that day’s results. On a fresh run, read `pain-points/complaints.md`, [group the new records](skills/pain-point-finder/SKILL.md), then run `python3 skills/pain-point-finder/scripts/pain_points.py --groups`. Keep the full reviews local. See also the [portable power station example in Chinese](examples/pain-point-finder/power-stations/report.md).
 
 Your agent reads and groups; the script fetches, refuses a quote that is not word for word, and counts. The cost is the data alone, not your agent's.
 

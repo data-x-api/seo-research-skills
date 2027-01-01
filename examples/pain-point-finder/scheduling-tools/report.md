@@ -8,17 +8,17 @@ Read on 2026-12-26: 125 posts and reviews (Calendly 55, Acuity Scheduling 51, Sa
 
 | Pain | Said in (of 125 posts and reviews read) | Products (of theirs read) | Where | When | How solid |
 | --- | ---: | --- | --- | --- | --- |
-| Nobody to talk to when something breaks: a chatbot, or no answer | 13 | Calendly 8/55, Acuity Scheduling 5/51 | Trustpilot 13 | 2026-07-13 … 2026-12-19 | repeated |
+| Hard to get help when something breaks, even after reaching support | 13 | Calendly 8/55, Acuity Scheduling 5/51 | Trustpilot 13 | 2026-07-13 … 2026-12-19 | repeated |
 | The useful parts sit behind the paid plan, or cost too much for a one-person business | 8 | Calendly 4/55, Acuity Scheduling 4/51 | Trustpilot 2, G2 6 | 2024-05-29 … 2026-12-20 | repeated |
-| Still charged after pausing, leaving or trying to cancel | 7 | Calendly 4/55, Acuity Scheduling 3/51 | Trustpilot 6, G2 1 | 2026-07-18 … 2026-12-04 | repeated |
-| Down during working hours, with no word on when it is back | 5 | Calendly 1/55, Acuity Scheduling 4/51 | Trustpilot 4, Reddit 1 | 2026-10-21 … 2026-10-28 | one bad moment: most within three days |
-| Text reminders were taken away or made opt-in, and clients miss appointments | 3 | Acuity Scheduling 3/51 | Trustpilot 2, Reddit 1 | 2026-05-28 … 2026-11-18 | repeated |
+| Hard to cancel a subscription or stop paying for an unused service | 7 | Calendly 4/55, Acuity Scheduling 3/51 | Trustpilot 6, G2 1 | 2026-07-18 … 2026-12-04 | repeated |
+| Booking or calendar access interrupted during the workday | 5 | Calendly 1/55, Acuity Scheduling 4/51 | Trustpilot 4, Reddit 1 | 2026-10-21 … 2026-10-28 | one bad moment: most within three days |
+| Booking texts discontinued or reminders require a new opt-in | 3 | Acuity Scheduling 3/51 | Trustpilot 2, Reddit 1 | 2026-05-28 … 2026-11-18 | repeated |
 | A clock change moves booked appointments to the wrong hour | 2 | Calendly 1/55, Acuity Scheduling 1/51 | Trustpilot 2 | 2026-10-23 … 2026-11-03 | a few voices |
-| They want to host it themselves | 2 | Calendly 2/55 | Reddit 2 | 2026-06-19 … 2026-08-07 | a few voices |
+| Looking for a scheduling tool they can host themselves | 2 | Calendly 2/55 | Reddit 2 | 2026-06-19 … 2026-08-07 | a few voices |
 
 These are posts, not people: one person may have written several. Fewer than three are "a few voices". Three or more within three days, and most of the group, are "one bad moment". "Repeated" is three or more over a longer time, from two products or two sources. None of them is proof that anybody would pay.
 
-### Nobody to talk to when something breaks: a chatbot, or no answer
+### Hard to get help when something breaks, even after reaching support
 
 - “Their support is mostly AI-driven and doesn't help.” [T15 · Calendly, Trustpilot, 2026-07-31](https://www.trustpilot.com/reviews/6a6ce2f56789516dfda9f0b3)
 - “I just had to take a lot of time fighting with AI to find actual support.” [T24 · Acuity Scheduling, Trustpilot, 2026-12-07](https://www.trustpilot.com/reviews/6b161811e7ee90ac13c0fea8)
@@ -55,7 +55,7 @@ Also said by people promoting their own tool, not counted: [R4](https://www.redd
 
 **How to test it:** Show a page with exactly that free plan to 100 visitors who look for free scheduling software and count sign-ups that reach a second event type. Set the number you need before you start.
 
-### Still charged after pausing, leaving or trying to cancel
+### Hard to cancel a subscription or stop paying for an unused service
 
 - “I paused my service five months ago. They kept charging me anyway.” [T12 · Calendly, Trustpilot, 2026-08-17](https://www.trustpilot.com/reviews/6a82365c6a67cd52cffe368f)
 - “When that email is deactivated, there is no alternative.” [T16 · Calendly, Trustpilot, 2026-07-18](https://www.trustpilot.com/reviews/6a5b288347cbd292f4d7f6f5)
@@ -69,7 +69,7 @@ All of them: [T2](https://www.trustpilot.com/reviews/6b05fb73111060f6933b72f9) [
 
 **How to test it:** Put the pause and the end date on your pricing page for half the visitors for four weeks, and compare how many start a trial. No difference: keep it as good manners, not as a selling point.
 
-### Down during working hours, with no word on when it is back
+### Booking or calendar access interrupted during the workday
 
 - “"Down for maintenance" during the workday?” [T32 · Acuity Scheduling, Trustpilot, 2026-10-21](https://www.trustpilot.com/reviews/6ad8dc82f8dd1ebe638ce73d)
 - “Losing customers because the booking software has been down all day is incredibly frustrating” [T31 · Acuity Scheduling, Trustpilot, 2026-10-21](https://www.trustpilot.com/reviews/6ad8f0fc9b82444711cf707b)
@@ -88,7 +88,7 @@ All of them: [T6](https://www.trustpilot.com/reviews/6ae170ed0c19de5bbd405765) [
 
 **How to test it:** Watch both public status pages for a month and count the outages in US business hours before using reliability as an argument.
 
-### Text reminders were taken away or made opt-in, and clients miss appointments
+### Booking texts discontinued or reminders require a new opt-in
 
 - “I’m literally looking for another booking system” [R23 · Acuity Scheduling, Reddit, 2026-05-28](https://www.reddit.com/r/hairstylist/comments/1tqjw04/acuity_scheduling_sms_appointment_reminders/)
 - “SMS appointment reminders for me and my team are being discontinued” [T27 · Acuity Scheduling, Trustpilot, 2026-11-12](https://www.trustpilot.com/reviews/6af5ca725e2544a4be7837fc)
@@ -113,7 +113,7 @@ All of them: [T5](https://www.trustpilot.com/reviews/6aea4eb5a572d536041031d7) [
 
 **How to test it:** Run your own product through the next clock change with a test calendar. Two voices are a check to pass, not a reason anyone buys.
 
-### They want to host it themselves
+### Looking for a scheduling tool they can host themselves
 
 - “I’d rather switch to something open source if it’s not a pain to run.” [R3 · Calendly, Reddit, 2026-06-19](https://www.reddit.com/r/opensourcealternative/comments/1u9rxqr/is_there_a_good_open_source_scheduling_tool_like/)
 
@@ -132,21 +132,21 @@ Searches a month in US only, as Google estimates them, for 17 words picked by ha
 | What it asks | Search word | Searches | Difficulty | Per click | On the first page now | Pain |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | asks for this, no product named | free appointment scheduling software | 170 | 85 | $16.90 | gosite.com, trafft.com, cozycal.com, ibusinesslender.com, research.com | The useful parts sit behind the paid plan, or cost too much for a one-person business |
-| asks for this, no product named | appointment scheduling software with text reminders | 10 |  |  | guideflow.com, spyne.ai, grworks.com, softwaresuggest.com, getapp.com | Text reminders were taken away or made opt-in, and clients miss appointments |
-| asks for this, no product named | self hosted scheduling software | 10 |  |  | reddit.com, awesome-selfhosted.net, easyappointments.org, blog.resgrid.com, youtube.com | They want to host it themselves |
-| asks for this, no product named | scheduling software with phone support | no figure |  |  | calendly.com, squareup.com, appointy.com, zapier.com, emailtooltester.com | Nobody to talk to when something breaks: a chatbot, or no answer |
+| asks for this, no product named | appointment scheduling software with text reminders | 10 |  |  | guideflow.com, spyne.ai, grworks.com, softwaresuggest.com, getapp.com | Booking texts discontinued or reminders require a new opt-in |
+| asks for this, no product named | self hosted scheduling software | 10 |  |  | reddit.com, awesome-selfhosted.net, easyappointments.org, blog.resgrid.com, youtube.com | Looking for a scheduling tool they can host themselves |
+| asks for this, no product named | scheduling software with phone support | no figure |  |  | calendly.com, squareup.com, appointy.com, zapier.com, emailtooltester.com | Hard to get help when something breaks, even after reaching support |
 | wants to replace a product by name | free calendly alternative | 390 | 3 | $8.79 | simplymeet.me, calendly-alternatives.org, zoho.com, zapier.com, youtube.com | The useful parts sit behind the paid plan, or cost too much for a one-person business |
-| wants to replace a product by name | open source calendly alternative | 20 | 45 | $2.13 | github.com, reddit.com, meetrix.io, use-apify.com, cloud68.co | They want to host it themselves |
-| next to it, not this pain | sms appointment reminders | 90 | 29 | $30.40 | emitrr.com, myshyft.com, texty.pro, reminderly.com, blog.zumvu.com | Text reminders were taken away or made opt-in, and clients miss appointments |
-| next to it, not this pain | appointment reminder text service | 20 | 46 | $26.00 | appointmentreminder.com, squareup.com, workspace.google.com, reddit.com, ohmd.com | Text reminders were taken away or made opt-in, and clients miss appointments |
+| wants to replace a product by name | open source calendly alternative | 20 | 45 | $2.13 | github.com, reddit.com, meetrix.io, use-apify.com, cloud68.co | Looking for a scheduling tool they can host themselves |
+| next to it, not this pain | sms appointment reminders | 90 | 29 | $30.40 | emitrr.com, myshyft.com, texty.pro, reminderly.com, blog.zumvu.com | Booking texts discontinued or reminders require a new opt-in |
+| next to it, not this pain | appointment reminder text service | 20 | 46 | $26.00 | appointmentreminder.com, squareup.com, workspace.google.com, reddit.com, ohmd.com | Booking texts discontinued or reminders require a new opt-in |
 | about the product itself | calendly pricing | 3,600 | 27 | $7.25 | calendly.com, capterra.com, zoho.com, tidycal.com, popup.fm | The useful parts sit behind the paid plan, or cost too much for a one-person business |
 | about the product itself | acuity scheduling pricing | 880 | 32 | $7.22 | acuityscheduling.com, support.squarespace.com, capterra.com, wired.com, koalendar.com | The useful parts sit behind the paid plan, or cost too much for a one-person business |
-| about the product itself | acuity scheduling customer service | 320 | 41 | $30.29 | help.acuityscheduling.com, acuityscheduling.com, acuity.pissedconsumer.com, acuitybrands.com, youtube.com | Nobody to talk to when something breaks: a chatbot, or no answer |
-| about the product itself | cancel calendly subscription | 210 | 21 |  | youtube.com, deletedesk.org, facebook.com | Still charged after pausing, leaving or trying to cancel |
-| about the product itself | calendly down | 210 | 31 |  | calendlystatus.com, downdetector.com, uptime.com, isitdownrightnow.com, pulsapi.com | Down during working hours, with no word on when it is back |
-| about the product itself | calendly customer service | 170 | 28 | $1.02 | calendly.com, pissedconsumer.com, community.calendly.com, bbb.org, youtube.com | Nobody to talk to when something breaks: a chatbot, or no answer |
-| about the product itself | acuity scheduling down | 170 | 13 |  | status.acuityscheduling.com, isdown.app, x.com, eaglestatus.io, help.acuityscheduling.com | Down during working hours, with no word on when it is back |
-| about the product itself | how to cancel acuity scheduling | 20 | 13 |  | help.acuityscheduling.com, acuityscheduling.com, sparkmembership.com | Still charged after pausing, leaving or trying to cancel |
+| about the product itself | acuity scheduling customer service | 320 | 41 | $30.29 | help.acuityscheduling.com, acuityscheduling.com, acuity.pissedconsumer.com, acuitybrands.com, youtube.com | Hard to get help when something breaks, even after reaching support |
+| about the product itself | cancel calendly subscription | 210 | 21 |  | youtube.com, deletedesk.org, facebook.com | Hard to cancel a subscription or stop paying for an unused service |
+| about the product itself | calendly down | 210 | 31 |  | calendlystatus.com, downdetector.com, uptime.com, isitdownrightnow.com, pulsapi.com | Booking or calendar access interrupted during the workday |
+| about the product itself | calendly customer service | 170 | 28 | $1.02 | calendly.com, pissedconsumer.com, community.calendly.com, bbb.org, youtube.com | Hard to get help when something breaks, even after reaching support |
+| about the product itself | acuity scheduling down | 170 | 13 |  | status.acuityscheduling.com, isdown.app, x.com, eaglestatus.io, help.acuityscheduling.com | Booking or calendar access interrupted during the workday |
+| about the product itself | how to cancel acuity scheduling | 20 | 13 |  | help.acuityscheduling.com, acuityscheduling.com, sparkmembership.com | Hard to cancel a subscription or stop paying for an unused service |
 | about the product itself | calendly wrong time zone | no figure |  |  | calendly.com, community.calendly.com, youtube.com, zeeg.me | A clock change moves booked appointments to the wrong hour |
 
 Difficulty is an estimate of how hard the first page is, 0 to 100.

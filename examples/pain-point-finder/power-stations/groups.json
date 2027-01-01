@@ -1,6 +1,6 @@
 [
  {
-  "pain": "付了款才知道要等一两个月，交期还一推再推",
+  "pain": "下单后迟迟不发货，或交期一再推迟",
   "ids": [
    "T2",
    "T3",
@@ -37,7 +37,7 @@
   "hypothesis": "下单前就看到准确发货日，会有人因此选你。"
  },
  {
-  "pain": "坏了以后保修走不通，来回折腾很久",
+  "pain": "机器出了故障，保修或换机遇阻",
   "ids": [
    "T4",
    "T11",
@@ -78,7 +78,7 @@
   "hypothesis": "有人愿意为“修的时候先给一台备用机”多付钱。"
  },
  {
-  "pain": "太阳能板充不进去，或远不到宣传的功率",
+  "pain": "太阳能板充不进电或供电跟不上实际用量",
   "ids": [
    "T6",
    "T24",
@@ -100,7 +100,7 @@
    "solar generator calculator": "near",
    "how long to charge power station with solar panel": "near"
   },
-  "next": "拿这 7 条里写明型号的，照说明书核一遍：是配错了，还是机器坏了。配错的占多数，再做匹配查询；做出来先给 10 个准备买的人用，看他们会不会改主意。",
+  "next": "拿这 7 条里写明型号的，核对面板、充电输入和用电负载。先分清搭配不当、发电赶不上用电和故障，资料不够的单列。若搭配不当居多，再请 10 个准备买的人试用匹配查询，看他们会不会改主意。",
   "hypothesis": "买之前能查到“这块板配这台机器一天充多少”，会少买错、少退货。"
  },
  {
@@ -145,7 +145,7 @@
   "hypothesis": "老机型的机主愿意买能兼容的扩展电池。"
  },
  {
-  "pain": "离不开厂家的 App 和云端",
+  "pain": "不想依赖厂家的 App 或云端来控制设备",
   "ids": [
    "R4",
    "R29",
@@ -169,7 +169,7 @@
   "hypothesis": "有一部分人会因为“不装 App 也能全用”而选一台机器。"
  },
  {
-  "pain": "订单取消不掉，退款拖着",
+  "pain": "订单难取消，或货款迟迟拿不回来",
   "ids": [
    "T13",
    "T19",
@@ -185,18 +185,18 @@
    "T19": "I had to call my credit card and dispute the charge"
   },
   "against": {
-   "R62": "The company paid returned shipping and confirmation of refund"
+   "R10": "So Amex has given us the money back."
   },
   "words": {
    "cancel jackery order": "same",
    "cancel ecoflow order": "same",
    "ecoflow return policy": "same"
   },
-  "next": "对一半访客显示这句话，跑四周，比较下单率和取消率。先定好差多少才算有用。",
+  "next": "先把撤单、商家确认和实际到账分开。[R62 · Bluetti, Reddit, 2026-07-28](https://www.reddit.com/r/Pecron/comments/1v96sa0/returned_bluetti/) 说商家承担寄回运费并确认会退钱，没写到账日。R10 是电池故障后由发卡机构退回款项，不能据此说商家撤单顺利。若店铺已支持自助撤单，给一半访客展示这项功能，四周后比较下单率和取消率。先定好差多少才算有用。",
   "hypothesis": "下单页写明“发货前自己点一下就能取消”，会让犹豫的人敢下单。"
  },
  {
-  "pain": "首单优惠是个空头：下单后才给码，或者码用不了",
+  "pain": "下单时用不了优惠码，或没有按优惠价结算",
   "ids": [
    "T14",
    "T21",

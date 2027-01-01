@@ -1,6 +1,6 @@
 [
  {
-  "pain": "Nobody to talk to when something breaks: a chatbot, or no answer",
+  "pain": "Hard to get help when something breaks, even after reaching support",
   "ids": [
    "T3",
    "T6",
@@ -34,7 +34,7 @@
   "hypothesis": "Some one-person businesses would pay more for a scheduler where a person answers the same day."
  },
  {
-  "pain": "Still charged after pausing, leaving or trying to cancel",
+  "pain": "Hard to cancel a subscription or stop paying for an unused service",
   "ids": [
    "T2",
    "T7",
@@ -90,7 +90,7 @@
   "hypothesis": "Freelancers who need two or three event types would move for a free plan that has them."
  },
  {
-  "pain": "Down during working hours, with no word on when it is back",
+  "pain": "Booking or calendar access interrupted during the workday",
   "ids": [
    "T6",
    "T31",
@@ -114,7 +114,7 @@
   "hypothesis": "Most of this was one outage; it may not say anything lasting about reliability."
  },
  {
-  "pain": "Text reminders were taken away or made opt-in, and clients miss appointments",
+  "pain": "Booking texts discontinued or reminders require a new opt-in",
   "ids": [
    "T26",
    "T27",
@@ -150,7 +150,7 @@
   "hypothesis": "A clock change can break bookings in any scheduler, yours included."
  },
  {
-  "pain": "They want to host it themselves",
+  "pain": "Looking for a scheduling tool they can host themselves",
   "ids": [
    "R1",
    "R3"
